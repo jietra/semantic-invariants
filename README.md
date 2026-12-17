@@ -168,8 +168,8 @@ In an embedding space $X$, this convergence could be investigated through
 
 $$
 W_2\left(
-(f_X)_{\#}P_n,
-(f_X)_{\#}P_\star
+(f_X)_{\\#}P_n,
+(f_X)_{\\#}P_\star
 \right)
 \longrightarrow 0.
 $$
@@ -345,7 +345,7 @@ However, it may provide an empirical starting point for investigating algebraic 
 Our embedding space is already a model-dependent representation: it is **a projection**. If $P_C$ denotes a hypothetical law over realizations, then
 
 $$
-\mu_C^X=(f_X)_{\#}P_C.
+\mu_C^X=(f_X)_{\\#}P_C.
 $$
 
 Another encoder produces $\mu_C^{X'}$. We do not need to assume or identify a bijection between the two spaces to compare relational properties calculated separately. Does a unique absolute semantic space exist behind them? This remains an open question. Plato's cave is a useful metaphor for this epistemic limitation, not evidence that a hidden truth-space exists.
