@@ -13,7 +13,7 @@ Consider the proposition:
 
 A passive formulation or a recipient-oriented reformulation may preserve the central propositional content (positive transformations). Negation, future tense (`future`), and role exchange (`role_swap`) change the meaning (negative transformations). We would expect positive transformations to result in embeddings closer to the original sentence embedding, while negative ones would be further.
 
-Yet, in my initial experiments with MiniLM and multilingual E5, I observed that two negative transforamtions, `role_swap` and `future`, remained extremely close to the canonical sentence (cosine distance to the original sentence embedding), sometimes closer than meaning-preserving alternatives.
+Yet, in my initial experiments with MiniLM and multilingual E5, I observed that two negative transformations, `role_swap` and `future`, remained extremely close to the canonical sentence (cosine distance to the original sentence embedding), sometimes closer than meaning-preserving alternatives.
 
 ![Cosine distance to reference by transformation](plots/02_distance_by_variant.png)
 ![Cosine distance to reference by transformation](plots_e5_/02_distance_by_variant.png)
@@ -80,7 +80,7 @@ $$
 
 The plan $\pi$ records how mass can be matched between realizations, not only a scalar distance.
 
-In an earlier experiment, for simplicity, I constructed **uniform, equal-size concept measures** from meaning-preserving variants. One descriptive diagnostic compares the nearest other concept to within-concept dispersion:
+In an earlier experiment, for simplicity, I constructed **uniform, equal-sized concept measures** from meaning-preserving variants. One descriptive diagnostic compares the nearest other concept to within-concept dispersion:
 
 $$
 R(C)=\frac{\min_{D\ne C}W_2(\mu_C,\mu_D)}{\mathrm{Dispersion}(\mu_C)}.
@@ -350,7 +350,7 @@ $$
 
 Another encoder produces $\mu_C^{X'}$. We do not need to assume or identify a bijection between the two spaces to compare relational properties calculated separately. Does a unique absolute semantic space exist behind them? This remains an open question. Plato's cave is a useful metaphor for this epistemic limitation, not evidence that a hidden truth-space exists.
 
-Anyhow, we focus here on a representation based on perceptions we can access i.e. the projection accessible to our agent (be it NLP, vision processing...). Hence, **we do not need to know wether an absolute semantic space exists: we only care about the world representation we build from perceived signals**.
+Anyhow, we focus here on a representation based on perceptions we can access i.e. the projection accessible to our agent (be it NLP, vision processing...). Hence, **we do not need to know whether an absolute semantic space exists: we only care about the world representation we build from perceived signals**.
 
 The objective is not to construct separate linguistic and visual semantic spaces, but to investigate whether different perceptual modalities can contribute to a common distributional representation of concepts. Such a shared semantic representation need not be an absolute representation of reality. It may simply be the internal space constructed by an agent from its available perceptual modalities.
 
@@ -364,7 +364,7 @@ $$
 
 > This resonates with my earlier work, [*A Wasserstein Geometric Framework for Hebbian Plasticity*](https://arxiv.org/abs/2604.16052). There the distributions describe internal memory and synaptic configurations, **not** paraphrases. That framework studies memory plasticity using Wasserstein minimizing movements, metric-graph realizations, and external observable mappings. The connection is conceptual; neither project validates the other.
 
-Perhaps some aspects of intelligence are more naturally described by distributions evolving on structured or changing geometries than by a flat euclidean geometry. This remains an open conjecture, not a neuroscientific conclusion.
+Perhaps some aspects of intelligence are more naturally described by distributions evolving on structured or changing geometries than by a flat Euclidean geometry. This remains an open conjecture, not a neuroscientific conclusion.
 
 ## 6. Reproducing the experiments
 
