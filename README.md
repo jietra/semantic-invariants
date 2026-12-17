@@ -83,7 +83,7 @@ The plan $\pi$ records how mass can be matched between realizations, not only a 
 In an earlier experiment, for simplicity, I constructed **uniform, equal-size concept measures** from meaning-preserving variants. One descriptive diagnostic compares the nearest other concept to within-concept dispersion:
 
 $$
-R(C)=\frac{\min_{D\ne C}W_2(\mu_C,\mu_D)}{\operatorname{Dispersion}(\mu_C)}.
+R(C)=\frac{\min_{D\ne C}W_2(\mu_C,\mu_D)}{\mathrm{Dispersion}(\mu_C)}.
 $$
 
 ![Local separation ratio](w2_concepts_e5_/local_separation_ratio.png)
@@ -168,8 +168,8 @@ In an embedding space $X$, this convergence could be investigated through
 
 $$
 W_2\left(
-(f_X)_\#P_n,
-(f_X)_\#P_\star
+(f_X)_{\#}P_n,
+(f_X)_{\#}P_\star
 \right)
 \longrightarrow 0.
 $$
@@ -197,9 +197,7 @@ Suppose that repeated application of a semantic transformation converges toward 
 We may then define a consolidation operator
 
 $$
-\mathcal C(P)
-=
-\lim_{n\to\infty} P K^n,
+\mathcal{C(P)} = \lim_{n\to\infty} P K^n,
 $$
 
 whenever this limit exists.
@@ -256,9 +254,7 @@ A more specific concept, such as "black cat", could then be obtained by restrict
 Let $B \subseteq X$ represent this property. We may define
 
 $$
-\mu_{\mathrm{black\ cat}}
-=
-\mu_{\mathrm{cat}}(\cdot\mid B),
+\mu_{\mathrm{black\ cat}} = \mu_{\mathrm{cat}}(\cdot\mid B),
 $$
 
 provided $\mu_{\mathrm{cat}}(B)>0$.
@@ -335,12 +331,7 @@ $$
 A finite measure of their non-commutation is
 
 $$
-\Delta_{A,B}(C)
-=
-W_2\left(
-T_A T_B(\mu_C),
-T_B T_A(\mu_C)
-\right).
+\Delta_{A,B}(C) = W_2\left(T_A T_B(\mu_C), T_B T_A(\mu_C) \right).
 $$
 
 The resulting quantity is not a Lie bracket. Related work studies [linguistic loops and geometric invariants](https://arxiv.org/abs/2503.23311).
@@ -354,7 +345,7 @@ However, it may provide an empirical starting point for investigating algebraic 
 Our embedding space is already a model-dependent representation: it is **a projection**. If $P_C$ denotes a hypothetical law over realizations, then
 
 $$
-\mu_C^X=(f_X)_\#P_C.
+\mu_C^X=(f_X)_{\#}P_C.
 $$
 
 Another encoder produces $\mu_C^{X'}$. We do not need to assume or identify a bijection between the two spaces to compare relational properties calculated separately. Does a unique absolute semantic space exist behind them? This remains an open question. Plato's cave is a useful metaphor for this epistemic limitation, not evidence that a hidden truth-space exists.
