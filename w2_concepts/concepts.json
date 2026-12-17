@@ -1,0 +1,222 @@
+[
+  {
+    "key": "Alice montre un plan à Emma.",
+    "semantic_ids": [
+      "S093"
+    ],
+    "reference": "Alice montre un plan à Emma.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Alice montre un plan à Emma.",
+      "C'est Alice qui montre un plan à Emma.",
+      "Alice présente un plan à Emma.",
+      "Un plan est montré à Emma par Alice.",
+      "Emma voit un plan de Alice."
+    ],
+    "within_dispersion": 0.23133227440765503
+  },
+  {
+    "key": "Claire apporte un livre à Nicolas.",
+    "semantic_ids": [
+      "S095"
+    ],
+    "reference": "Claire apporte un livre à Nicolas.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Claire apporte un livre à Nicolas.",
+      "C'est Claire qui apporte un livre à Nicolas.",
+      "Claire amène un livre à Nicolas.",
+      "Un livre est apporté à Nicolas par Claire.",
+      "Nicolas reçoit un livre de Claire."
+    ],
+    "within_dispersion": 0.28446595321901713
+  },
+  {
+    "key": "Emma prête une photo à Sophie.",
+    "semantic_ids": [
+      "S099"
+    ],
+    "reference": "Emma prête une photo à Sophie.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Emma prête une photo à Sophie.",
+      "C'est Emma qui prête une photo à Sophie.",
+      "Emma confie une photo à Sophie.",
+      "Une photo est prêté à Sophie par Emma.",
+      "Sophie emprunte une photo de Emma."
+    ],
+    "within_dispersion": 0.30848447026981435
+  },
+  {
+    "key": "Julien apporte un colis à Thomas.",
+    "semantic_ids": [
+      "S100"
+    ],
+    "reference": "Julien apporte un colis à Thomas.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Julien apporte un colis à Thomas.",
+      "C'est Julien qui apporte un colis à Thomas.",
+      "Julien amène un colis à Thomas.",
+      "Un colis est apporté à Thomas par Julien.",
+      "Thomas reçoit un colis de Julien."
+    ],
+    "within_dispersion": 0.34277245485252084
+  },
+  {
+    "key": "Luc donne un rapport à Julien.",
+    "semantic_ids": [
+      "S096"
+    ],
+    "reference": "Luc donne un rapport à Julien.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Luc donne un rapport à Julien.",
+      "C'est Luc qui donne un rapport à Julien.",
+      "Luc remet un rapport à Julien.",
+      "Un rapport est donné à Julien par Luc.",
+      "Julien reçoit un rapport de Luc."
+    ],
+    "within_dispersion": 0.32299670606240466
+  },
+  {
+    "key": "Marie donne un dossier à Luc.",
+    "semantic_ids": [
+      "S091"
+    ],
+    "reference": "Marie donne un dossier à Luc.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Marie donne un dossier à Luc.",
+      "C'est Marie qui donne un dossier à Luc.",
+      "Marie remet un dossier à Luc.",
+      "Un dossier est donné à Luc par Marie.",
+      "Luc reçoit un dossier de Marie."
+    ],
+    "within_dispersion": 0.3948460274914139
+  },
+  {
+    "key": "Nicolas montre une lettre à Luc.",
+    "semantic_ids": [
+      "S098"
+    ],
+    "reference": "Nicolas montre une lettre à Luc.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Nicolas montre une lettre à Luc.",
+      "C'est Nicolas qui montre une lettre à Luc.",
+      "Nicolas présente une lettre à Luc.",
+      "Une lettre est montré à Luc par Nicolas.",
+      "Luc voit une lettre de Nicolas."
+    ],
+    "within_dispersion": 0.36249627105669957
+  },
+  {
+    "key": "Paul envoie un carnet à Nicolas.",
+    "semantic_ids": [
+      "S092"
+    ],
+    "reference": "Paul envoie un carnet à Nicolas.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Paul envoie un carnet à Nicolas.",
+      "C'est Paul qui envoie un carnet à Nicolas.",
+      "Paul expédie un carnet à Nicolas.",
+      "Un carnet est envoyé à Nicolas par Paul.",
+      "Nicolas reçoit un carnet de Paul."
+    ],
+    "within_dispersion": 0.374525738780415
+  },
+  {
+    "key": "Sophie envoie un message à Alice.",
+    "semantic_ids": [
+      "S097"
+    ],
+    "reference": "Sophie envoie un message à Alice.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Sophie envoie un message à Alice.",
+      "C'est Sophie qui envoie un message à Alice.",
+      "Sophie expédie un message à Alice.",
+      "Un message est envoyé à Alice par Sophie.",
+      "Alice reçoit un message de Sophie."
+    ],
+    "within_dispersion": 0.198286933001676
+  },
+  {
+    "key": "Thomas prête une clé à Paul.",
+    "semantic_ids": [
+      "S094"
+    ],
+    "reference": "Thomas prête une clé à Paul.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Thomas prête une clé à Paul.",
+      "C'est Thomas qui prête une clé à Paul.",
+      "Thomas confie une clé à Paul.",
+      "Une clé est prêté à Paul par Thomas.",
+      "Paul emprunte une clé de Thomas."
+    ],
+    "within_dispersion": 0.31871957710848886
+  }
+]

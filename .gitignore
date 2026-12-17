@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+
+# Model files
+*.gguf
+*.safetensors
+
+# Temporary files
+*.log
+
+
+article_latex/
+distribution_test/
+metrics_e5/
+plots_e5/
+Dataset_JSONL_embedd_e5.jsonl

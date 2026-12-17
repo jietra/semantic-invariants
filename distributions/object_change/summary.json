@@ -1,0 +1,13 @@
+{
+  "source": "Marie donne un colis à Luc.",
+  "paraphrase_count": 17,
+  "judge_runs": 5,
+  "effective_support_exp_entropy": 16.390203648191157,
+  "max_weight": 0.09588365229100582,
+  "min_positive_weight": 0.029455457983796996,
+  "zero_weight_count": 0,
+  "bucket_count_excluding_noise": 1,
+  "noise_mass": 0.0,
+  "embedding_model": "intfloat/multilingual-e5-base",
+  "weight_formula": "equivalence^2.0 * naturalness^1.0 * typicality^1.0; poids nul si equivalence < 0.75; normalisation finale"
+}

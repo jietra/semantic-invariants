@@ -1,0 +1,74 @@
+{
+  "passive": {
+    "count": 100,
+    "displacement_norm_mean": 0.13968535951327785,
+    "displacement_norm_std": 0.019718436341480086,
+    "mean_displacement_norm": 0.1109133563525448,
+    "displacement_concentration": 0.7940227718854236,
+    "mean_pairwise_direction_cosine": 0.6256384523786191
+  },
+  "recipient_view": {
+    "count": 100,
+    "displacement_norm_mean": 0.17093362709537485,
+    "displacement_norm_std": 0.015565688054280866,
+    "mean_displacement_norm": 0.11614219055094159,
+    "displacement_concentration": 0.6794578253823538,
+    "mean_pairwise_direction_cosine": 0.45167943987259007
+  },
+  "paraphrase_1": {
+    "count": 100,
+    "displacement_norm_mean": 0.10109921098309367,
+    "displacement_norm_std": 0.02596845341908961,
+    "mean_displacement_norm": 0.044932506066093655,
+    "displacement_concentration": 0.44443973033189643,
+    "mean_pairwise_direction_cosine": 0.16646072649247595
+  },
+  "cleft": {
+    "count": 100,
+    "displacement_norm_mean": 0.1229280603309239,
+    "displacement_norm_std": 0.01913881311702016,
+    "mean_displacement_norm": 0.10665845971663568,
+    "displacement_concentration": 0.8676494156786477,
+    "mean_pairwise_direction_cosine": 0.7568142530940092
+  },
+  "negation": {
+    "count": 100,
+    "displacement_norm_mean": 0.2849800820421158,
+    "displacement_norm_std": 0.01462825636375799,
+    "mean_displacement_norm": 0.26763257562006143,
+    "displacement_concentration": 0.9391273021688209,
+    "mean_pairwise_direction_cosine": 0.8809563437925523
+  },
+  "role_swap": {
+    "count": 100,
+    "displacement_norm_mean": 0.09098585528399222,
+    "displacement_norm_std": 0.01504091443456874,
+    "mean_displacement_norm": 0.02122572171324219,
+    "displacement_concentration": 0.2332859502940407,
+    "mean_pairwise_direction_cosine": 0.027109568190243828
+  },
+  "recipient_change": {
+    "count": 100,
+    "displacement_norm_mean": 0.29318864428180086,
+    "displacement_norm_std": 0.01667628664015524,
+    "mean_displacement_norm": 0.07785310794303706,
+    "displacement_concentration": 0.2655393019526631,
+    "mean_pairwise_direction_cosine": 0.05797589354071092
+  },
+  "object_change": {
+    "count": 100,
+    "displacement_norm_mean": 0.24211740631024053,
+    "displacement_norm_std": 0.04109363026933775,
+    "mean_displacement_norm": 0.019225018910662493,
+    "displacement_concentration": 0.07940370419311467,
+    "mean_pairwise_direction_cosine": -0.0026808236970215595
+  },
+  "future": {
+    "count": 100,
+    "displacement_norm_mean": 0.06835913045100007,
+    "displacement_norm_std": 0.010449322831454637,
+    "mean_displacement_norm": 0.0622970081962879,
+    "displacement_concentration": 0.9113194943423466,
+    "mean_pairwise_direction_cosine": 0.8234415351897652
+  }
+}

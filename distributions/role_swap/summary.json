@@ -1,0 +1,13 @@
+{
+  "source": "Luc donne un dossier à Marie.",
+  "paraphrase_count": 15,
+  "judge_runs": 5,
+  "effective_support_exp_entropy": 9.489245213878114,
+  "max_weight": 0.14387492847193598,
+  "min_positive_weight": 0.05909087577175836,
+  "zero_weight_count": 5,
+  "bucket_count_excluding_noise": 1,
+  "noise_mass": 0.0,
+  "embedding_model": "intfloat/multilingual-e5-base",
+  "weight_formula": "equivalence^2.0 * naturalness^1.0 * typicality^1.0; poids nul si equivalence < 0.75; normalisation finale"
+}

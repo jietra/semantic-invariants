@@ -1,0 +1,432 @@
+[
+  {
+    "id": 0,
+    "text": "Marie remet un dossier à Claire.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9400000000000001,
+      "typicality": 0.86
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.02236067977499787,
+      "typicality": 0.04183300132670378
+    },
+    "raw_score": 0.8084,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.14120045736372194
+  },
+  {
+    "id": 1,
+    "text": "Marie transmet un dossier à Claire.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9099999999999999,
+      "typicality": 0.82
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.022360679774997866,
+      "typicality": 0.04472135954999578
+    },
+    "raw_score": 0.7461999999999999,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.1303361965423173
+  },
+  {
+    "id": 2,
+    "text": "Un dossier est remis par Marie à Claire.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8099999999999999,
+      "typicality": 0.6799999999999999
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.10246950765959602,
+      "typicality": 0.130384048104053
+    },
+    "raw_score": 0.5508,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.09620634823841916
+  },
+  {
+    "id": 3,
+    "text": "Un dossier est transmis par Marie à Claire.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8,
+      "typicality": 0.7
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.07071067811865477,
+      "typicality": 0.07071067811865477
+    },
+    "raw_score": 0.5599999999999999,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.09781328070717997
+  },
+  {
+    "id": 4,
+    "text": "Claire reçoit un dossier de la part de Marie.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9099999999999999,
+      "typicality": 0.8299999999999998
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.02236067977499787,
+      "typicality": 0.027386127875258272
+    },
+    "raw_score": 0.7552999999999997,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.13192566235380895
+  },
+  {
+    "id": 5,
+    "text": "Marie fait don d'un dossier à Claire.",
+    "mean": {
+      "equivalence": 0.8,
+      "naturalness": 0.8400000000000001,
+      "typicality": 0.6599999999999999
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0894427190999916,
+      "typicality": 0.0547722557505166
+    },
+    "raw_score": 0.3548160000000001,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.061974494656069246
+  },
+  {
+    "id": 6,
+    "text": "Marie confie un dossier à Claire.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9,
+      "typicality": 0.8099999999999999
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0,
+      "typicality": 0.022360679774997866
+    },
+    "raw_score": 0.729,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.12733193149202537
+  },
+  {
+    "id": 7,
+    "text": "Marie délègue un dossier à Claire.",
+    "mean": {
+      "equivalence": 0.66,
+      "naturalness": 0.79,
+      "typicality": 0.58
+    },
+    "std": {
+      "equivalence": 0.1140175425099138,
+      "naturalness": 0.11401754250991382,
+      "typicality": 0.08366600265340754
+    },
+    "raw_score": 0.0,
+    "judgments": [
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.5,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.0
+  },
+  {
+    "id": 8,
+    "text": "Marie livre un dossier à Claire.",
+    "mean": {
+      "equivalence": 0.9200000000000002,
+      "naturalness": 0.8400000000000001,
+      "typicality": 0.72
+    },
+    "std": {
+      "equivalence": 0.13038404810405302,
+      "naturalness": 0.08215838362577495,
+      "typicality": 0.10954451150103325
+    },
+    "raw_score": 0.5119027200000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.08941229365380172
+  },
+  {
+    "id": 9,
+    "text": "Marie passe un dossier à Claire.",
+    "mean": {
+      "equivalence": 0.9800000000000001,
+      "naturalness": 0.9,
+      "typicality": 0.82
+    },
+    "std": {
+      "equivalence": 0.04472135954999579,
+      "naturalness": 0.061237243569579415,
+      "typicality": 0.08366600265340758
+    },
+    "raw_score": 0.7087752,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.1237993349926565
+  }
+]

@@ -1,0 +1,1378 @@
+[
+  {
+    "id": 0,
+    "text": "Marie ne livre pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.9,
+      "naturalness": 0.8200000000000001,
+      "typicality": 0.7
+    },
+    "std": {
+      "equivalence": 0.1414213562373095,
+      "naturalness": 0.04472135954999579,
+      "typicality": 0.07071067811865477
+    },
+    "raw_score": 0.4649400000000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.027208998288561385
+  },
+  {
+    "id": 1,
+    "text": "Marie ne remet pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9,
+      "typicality": 0.82
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0,
+      "typicality": 0.02738612787525827
+    },
+    "raw_score": 0.738,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      }
+    ],
+    "weight": 0.04318888617231965
+  },
+  {
+    "id": 2,
+    "text": "Marie ne fait pas don d'un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.78,
+      "naturalness": 0.7500000000000001,
+      "typicality": 0.63
+    },
+    "std": {
+      "equivalence": 0.16431676725154987,
+      "naturalness": 0.10000000000000003,
+      "typicality": 0.09746794344808962
+    },
+    "raw_score": 0.2874690000000001,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.016823124551586126
+  },
+  {
+    "id": 3,
+    "text": "Marie n'offre pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.8800000000000001,
+      "naturalness": 0.8400000000000001,
+      "typicality": 0.7
+    },
+    "std": {
+      "equivalence": 0.1095445115010332,
+      "naturalness": 0.0894427190999916,
+      "typicality": 0.07071067811865477
+    },
+    "raw_score": 0.4553472000000001,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.026647612994152407
+  },
+  {
+    "id": 4,
+    "text": "Marie ne transmet pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9,
+      "typicality": 0.8
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0,
+      "typicality": 0.0
+    },
+    "raw_score": 0.7200000000000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.0421354987047021
+  },
+  {
+    "id": 5,
+    "text": "Marie ne communique pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.9,
+      "naturalness": 0.78,
+      "typicality": 0.68
+    },
+    "std": {
+      "equivalence": 0.1414213562373095,
+      "naturalness": 0.10954451150103324,
+      "typicality": 0.10954451150103324
+    },
+    "raw_score": 0.42962400000000006,
+    "judgments": [
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.025142252077095747
+  },
+  {
+    "id": 6,
+    "text": "Marie ne passe pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8800000000000001,
+      "typicality": 0.7799999999999999
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.04472135954999578,
+      "typicality": 0.044721359549995836
+    },
+    "raw_score": 0.6864,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.040169175431816
+  },
+  {
+    "id": 7,
+    "text": "Marie ne fait pas passer de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.9199999999999999,
+      "naturalness": 0.8300000000000001,
+      "typicality": 0.72
+    },
+    "std": {
+      "equivalence": 0.130384048104053,
+      "naturalness": 0.04472135954999577,
+      "typicality": 0.0836660026534076
+    },
+    "raw_score": 0.5058086399999999,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.029600693466037675
+  },
+  {
+    "id": 8,
+    "text": "Luc ne reçoit pas de dossier de Marie.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8700000000000001,
+      "typicality": 0.7699999999999999
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.04472135954999579,
+      "typicality": 0.044721359549995836
+    },
+    "raw_score": 0.6699,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03920357025316658
+  },
+  {
+    "id": 9,
+    "text": "Il n’est pas donné à Luc de dossier par Marie.",
+    "mean": {
+      "equivalence": 0.8800000000000001,
+      "naturalness": 0.6599999999999999,
+      "typicality": 0.56
+    },
+    "std": {
+      "equivalence": 0.1095445115010332,
+      "naturalness": 0.0547722557505166,
+      "typicality": 0.0547722557505166
+    },
+    "raw_score": 0.28621824000000007,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.01674992816775294
+  },
+  {
+    "id": 10,
+    "text": "Marie n’apporte pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8800000000000001,
+      "typicality": 0.7799999999999999
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.04472135954999578,
+      "typicality": 0.044721359549995836
+    },
+    "raw_score": 0.6864,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.040169175431816
+  },
+  {
+    "id": 11,
+    "text": "Marie ne fournit pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.9800000000000001,
+      "naturalness": 0.8800000000000001,
+      "typicality": 0.79
+    },
+    "std": {
+      "equivalence": 0.04472135954999578,
+      "naturalness": 0.04472135954999579,
+      "typicality": 0.054772255750516634
+    },
+    "raw_score": 0.6676700800000002,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.03907307193195605
+  },
+  {
+    "id": 12,
+    "text": "On ne donne pas de dossier à Luc de la part de Marie.",
+    "mean": {
+      "equivalence": 0.96,
+      "naturalness": 0.68,
+      "typicality": 0.58
+    },
+    "std": {
+      "equivalence": 0.08944271909999157,
+      "naturalness": 0.08366600265340758,
+      "typicality": 0.08366600265340754
+    },
+    "raw_score": 0.36347904,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.02127134808209217
+  },
+  {
+    "id": 13,
+    "text": "Marie ne présente pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.82,
+      "naturalness": 0.78,
+      "typicality": 0.6399999999999999
+    },
+    "std": {
+      "equivalence": 0.1788854381999832,
+      "naturalness": 0.0836660026534076,
+      "typicality": 0.0547722557505166
+    },
+    "raw_score": 0.3356620799999999,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.019643457134802235
+  },
+  {
+    "id": 14,
+    "text": "Marie ne confie pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.96,
+      "naturalness": 0.86,
+      "typicality": 0.7699999999999999
+    },
+    "std": {
+      "equivalence": 0.08944271909999157,
+      "naturalness": 0.08944271909999163,
+      "typicality": 0.09746794344808965
+    },
+    "raw_score": 0.6102835199999999,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.035714722870084765
+  },
+  {
+    "id": 15,
+    "text": "Marie ne transmet pas le dossier à Luc.",
+    "mean": {
+      "equivalence": 0.96,
+      "naturalness": 0.89,
+      "typicality": 0.78
+    },
+    "std": {
+      "equivalence": 0.08944271909999157,
+      "naturalness": 0.054772255750516585,
+      "typicality": 0.0836660026534076
+    },
+    "raw_score": 0.63977472,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.037440592897029376
+  },
+  {
+    "id": 16,
+    "text": "Marie n’envoie pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.9400000000000001,
+      "naturalness": 0.9099999999999999,
+      "typicality": 0.8
+    },
+    "std": {
+      "equivalence": 0.08944271909999156,
+      "naturalness": 0.022360679774997866,
+      "typicality": 0.07071067811865477
+    },
+    "raw_score": 0.6432608000000002,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03764460361831339
+  },
+  {
+    "id": 17,
+    "text": "Marie ne fait pas parvenir de dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.89,
+      "typicality": 0.8
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.054772255750516585,
+      "typicality": 0.07071067811865477
+    },
+    "raw_score": 0.7120000000000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.04166732649687208
+  },
+  {
+    "id": 18,
+    "text": "Marie ne fait pas don d’un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.86,
+      "naturalness": 0.8,
+      "typicality": 0.6799999999999999
+    },
+    "std": {
+      "equivalence": 0.1341640786499874,
+      "naturalness": 0.10000000000000003,
+      "typicality": 0.08366600265340758
+    },
+    "raw_score": 0.40234239999999993,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.023545691213953793
+  },
+  {
+    "id": 19,
+    "text": "Marie ne donne pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 1.0,
+      "typicality": 1.0
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0,
+      "typicality": 0.0
+    },
+    "raw_score": 1.0,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 1.0,
+        "typicality": 1.0
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 1.0,
+        "typicality": 1.0
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 1.0,
+        "typicality": 1.0
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 1.0,
+        "typicality": 1.0
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 1.0,
+        "typicality": 1.0
+      }
+    ],
+    "weight": 0.05852152597875292
+  },
+  {
+    "id": 20,
+    "text": "Marie ne transmet pas un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.96,
+      "naturalness": 0.8600000000000001,
+      "typicality": 0.76
+    },
+    "std": {
+      "equivalence": 0.08944271909999157,
+      "naturalness": 0.0547722557505166,
+      "typicality": 0.05477225575051666
+    },
+    "raw_score": 0.6023577600000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03525089530034342
+  },
+  {
+    "id": 21,
+    "text": "Marie ne livre pas un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.9800000000000001,
+      "naturalness": 0.86,
+      "typicality": 0.76
+    },
+    "std": {
+      "equivalence": 0.04472135954999578,
+      "naturalness": 0.08944271909999162,
+      "typicality": 0.08944271909999162
+    },
+    "raw_score": 0.6277174400000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03673498247227628
+  },
+  {
+    "id": 22,
+    "text": "Marie ne remet pas un dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9,
+      "typicality": 0.8099999999999999
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0,
+      "typicality": 0.022360679774997866
+    },
+    "raw_score": 0.729,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.042662192438510875
+  },
+  {
+    "id": 23,
+    "text": "Marie ne communique pas un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.8800000000000001,
+      "naturalness": 0.74,
+      "typicality": 0.64
+    },
+    "std": {
+      "equivalence": 0.16431676725154987,
+      "naturalness": 0.13416407864998742,
+      "typicality": 0.1341640786499874
+    },
+    "raw_score": 0.3667558400000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.021463111418419355
+  },
+  {
+    "id": 24,
+    "text": "Marie ne passe pas un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.9199999999999999,
+      "naturalness": 0.8,
+      "typicality": 0.7
+    },
+    "std": {
+      "equivalence": 0.1095445115010332,
+      "naturalness": 0.07071067811865477,
+      "typicality": 0.07071067811865477
+    },
+    "raw_score": 0.4739839999999999,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.027738266969513217
+  },
+  {
+    "id": 25,
+    "text": "Marie ne fait pas passer un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.96,
+      "naturalness": 0.8099999999999999,
+      "typicality": 0.7100000000000001
+    },
+    "std": {
+      "equivalence": 0.08944271909999157,
+      "naturalness": 0.07416198487095665,
+      "typicality": 0.07416198487095665
+    },
+    "raw_score": 0.5300121600000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.03101712039049495
+  },
+  {
+    "id": 26,
+    "text": "Marie ne fait pas donner de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.7,
+      "naturalness": 0.62,
+      "typicality": 0.52
+    },
+    "std": {
+      "equivalence": 0.18708286933869708,
+      "naturalness": 0.08366600265340754,
+      "typicality": 0.08366600265340754
+    },
+    "raw_score": 0.0,
+    "judgments": [
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.5,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.5,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.0
+  },
+  {
+    "id": 27,
+    "text": "Marie n'offre pas un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.96,
+      "naturalness": 0.8500000000000002,
+      "typicality": 0.74
+    },
+    "std": {
+      "equivalence": 0.08944271909999157,
+      "naturalness": 0.04999999999999999,
+      "typicality": 0.05477225575051666
+    },
+    "raw_score": 0.5796864000000002,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03392413271712976
+  },
+  {
+    "id": 28,
+    "text": "Marie ne donne pas de document à Luc.",
+    "mean": {
+      "equivalence": 0.9,
+      "naturalness": 0.9099999999999999,
+      "typicality": 0.78
+    },
+    "std": {
+      "equivalence": 0.09999999999999998,
+      "naturalness": 0.02236067977499787,
+      "typicality": 0.0836660026534076
+    },
+    "raw_score": 0.574938,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      }
+    ],
+    "weight": 0.03364624910317224
+  },
+  {
+    "id": 29,
+    "text": "Marie ne fait pas transiter de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.8400000000000001,
+      "naturalness": 0.7,
+      "typicality": 0.6
+    },
+    "std": {
+      "equivalence": 0.23021728866442678,
+      "naturalness": 0.10000000000000003,
+      "typicality": 0.09999999999999998
+    },
+    "raw_score": 0.296352,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.5,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.017342971266855384
+  },
+  {
+    "id": 30,
+    "text": "Marie ne fait pas parvenir un dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8400000000000001,
+      "typicality": 0.74
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0547722557505166,
+      "typicality": 0.05477225575051666
+    },
+    "raw_score": 0.6216,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.036376980548392814
+  },
+  {
+    "id": 31,
+    "text": "Marie n’achemine pas de dossier à Luc.",
+    "mean": {
+      "equivalence": 0.86,
+      "naturalness": 0.78,
+      "typicality": 0.6599999999999999
+    },
+    "std": {
+      "equivalence": 0.1949358868961793,
+      "naturalness": 0.16431676725154984,
+      "typicality": 0.16733200530681513
+    },
+    "raw_score": 0.38074607999999993,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.5,
+        "typicality": 0.4
+      }
+    ],
+    "weight": 0.02228184161202833
+  }
+]

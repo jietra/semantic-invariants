@@ -1,0 +1,62 @@
+[
+  {
+    "concept": "Alice montre un plan à Emma.",
+    "nearest": "Sophie envoie un message à Alice.",
+    "w2": 0.7701317965521084,
+    "within_dispersion": 0.23133227440765503
+  },
+  {
+    "concept": "Claire apporte un livre à Nicolas.",
+    "nearest": "Paul envoie un carnet à Nicolas.",
+    "w2": 0.9041942892630397,
+    "within_dispersion": 0.28446595321901713
+  },
+  {
+    "concept": "Emma prête une photo à Sophie.",
+    "nearest": "Sophie envoie un message à Alice.",
+    "w2": 0.7766726925218097,
+    "within_dispersion": 0.30848447026981435
+  },
+  {
+    "concept": "Julien apporte un colis à Thomas.",
+    "nearest": "Luc donne un rapport à Julien.",
+    "w2": 0.7645860565875908,
+    "within_dispersion": 0.34277245485252084
+  },
+  {
+    "concept": "Luc donne un rapport à Julien.",
+    "nearest": "Julien apporte un colis à Thomas.",
+    "w2": 0.7645860565875908,
+    "within_dispersion": 0.32299670606240466
+  },
+  {
+    "concept": "Marie donne un dossier à Luc.",
+    "nearest": "Nicolas montre une lettre à Luc.",
+    "w2": 0.862882793993882,
+    "within_dispersion": 0.3948460274914139
+  },
+  {
+    "concept": "Nicolas montre une lettre à Luc.",
+    "nearest": "Paul envoie un carnet à Nicolas.",
+    "w2": 0.7451465559788893,
+    "within_dispersion": 0.36249627105669957
+  },
+  {
+    "concept": "Paul envoie un carnet à Nicolas.",
+    "nearest": "Nicolas montre une lettre à Luc.",
+    "w2": 0.7451465559788893,
+    "within_dispersion": 0.374525738780415
+  },
+  {
+    "concept": "Sophie envoie un message à Alice.",
+    "nearest": "Alice montre un plan à Emma.",
+    "w2": 0.7701317965521084,
+    "within_dispersion": 0.198286933001676
+  },
+  {
+    "concept": "Thomas prête une clé à Paul.",
+    "nearest": "Julien apporte un colis à Thomas.",
+    "w2": 0.8677482932418218,
+    "within_dispersion": 0.31871957710848886
+  }
+]

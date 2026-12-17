@@ -1,0 +1,227 @@
+[
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Claire apporte un livre à Nicolas.",
+    "w2": 1.1018516828905982
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Emma prête une photo à Sophie.",
+    "w2": 0.8757027420741246
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Julien apporte un colis à Thomas.",
+    "w2": 1.1858197442543281
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Luc donne un rapport à Julien.",
+    "w2": 1.2363959083598324
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Marie donne un dossier à Luc.",
+    "w2": 0.9744548214497035
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Nicolas montre une lettre à Luc.",
+    "w2": 1.1824866475732714
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Paul envoie un carnet à Nicolas.",
+    "w2": 1.2164483548580738
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 0.7701317965521084
+  },
+  {
+    "concept_a": "Alice montre un plan à Emma.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 1.1463991724904812
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Emma prête une photo à Sophie.",
+    "w2": 1.1161161924732002
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Julien apporte un colis à Thomas.",
+    "w2": 0.994121315266949
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Luc donne un rapport à Julien.",
+    "w2": 0.99353115733638
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Marie donne un dossier à Luc.",
+    "w2": 1.0042602530532887
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Nicolas montre une lettre à Luc.",
+    "w2": 0.9061534922959926
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Paul envoie un carnet à Nicolas.",
+    "w2": 0.9041942892630397
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 1.0844153909478522
+  },
+  {
+    "concept_a": "Claire apporte un livre à Nicolas.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 1.198148638254335
+  },
+  {
+    "concept_a": "Emma prête une photo à Sophie.",
+    "concept_b": "Julien apporte un colis à Thomas.",
+    "w2": 1.264348945716731
+  },
+  {
+    "concept_a": "Emma prête une photo à Sophie.",
+    "concept_b": "Luc donne un rapport à Julien.",
+    "w2": 1.326160484276875
+  },
+  {
+    "concept_a": "Emma prête une photo à Sophie.",
+    "concept_b": "Marie donne un dossier à Luc.",
+    "w2": 1.0913158554070956
+  },
+  {
+    "concept_a": "Emma prête une photo à Sophie.",
+    "concept_b": "Nicolas montre une lettre à Luc.",
+    "w2": 1.2731882293452126
+  },
+  {
+    "concept_a": "Emma prête une photo à Sophie.",
+    "concept_b": "Paul envoie un carnet à Nicolas.",
+    "w2": 1.3101154937356005
+  },
+  {
+    "concept_a": "Emma prête une photo à Sophie.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 0.7766726925218097
+  },
+  {
+    "concept_a": "Emma prête une photo à Sophie.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 1.2788365074700823
+  },
+  {
+    "concept_a": "Julien apporte un colis à Thomas.",
+    "concept_b": "Luc donne un rapport à Julien.",
+    "w2": 0.7645860565875908
+  },
+  {
+    "concept_a": "Julien apporte un colis à Thomas.",
+    "concept_b": "Marie donne un dossier à Luc.",
+    "w2": 1.0448325561043188
+  },
+  {
+    "concept_a": "Julien apporte un colis à Thomas.",
+    "concept_b": "Nicolas montre une lettre à Luc.",
+    "w2": 0.9336855233413193
+  },
+  {
+    "concept_a": "Julien apporte un colis à Thomas.",
+    "concept_b": "Paul envoie un carnet à Nicolas.",
+    "w2": 0.9768220149295253
+  },
+  {
+    "concept_a": "Julien apporte un colis à Thomas.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 1.2079349754770787
+  },
+  {
+    "concept_a": "Julien apporte un colis à Thomas.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 0.8677482932418218
+  },
+  {
+    "concept_a": "Luc donne un rapport à Julien.",
+    "concept_b": "Marie donne un dossier à Luc.",
+    "w2": 0.9559472124150875
+  },
+  {
+    "concept_a": "Luc donne un rapport à Julien.",
+    "concept_b": "Nicolas montre une lettre à Luc.",
+    "w2": 0.8054242202570568
+  },
+  {
+    "concept_a": "Luc donne un rapport à Julien.",
+    "concept_b": "Paul envoie un carnet à Nicolas.",
+    "w2": 0.8163894040093043
+  },
+  {
+    "concept_a": "Luc donne un rapport à Julien.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 1.220567356252258
+  },
+  {
+    "concept_a": "Luc donne un rapport à Julien.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 1.0227647345041546
+  },
+  {
+    "concept_a": "Marie donne un dossier à Luc.",
+    "concept_b": "Nicolas montre une lettre à Luc.",
+    "w2": 0.862882793993882
+  },
+  {
+    "concept_a": "Marie donne un dossier à Luc.",
+    "concept_b": "Paul envoie un carnet à Nicolas.",
+    "w2": 1.040129985178713
+  },
+  {
+    "concept_a": "Marie donne un dossier à Luc.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 0.9579714622271706
+  },
+  {
+    "concept_a": "Marie donne un dossier à Luc.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 0.9772229924727438
+  },
+  {
+    "concept_a": "Nicolas montre une lettre à Luc.",
+    "concept_b": "Paul envoie un carnet à Nicolas.",
+    "w2": 0.7451465559788893
+  },
+  {
+    "concept_a": "Nicolas montre une lettre à Luc.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 1.1220206149542502
+  },
+  {
+    "concept_a": "Nicolas montre une lettre à Luc.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 0.9117132023904764
+  },
+  {
+    "concept_a": "Paul envoie un carnet à Nicolas.",
+    "concept_b": "Sophie envoie un message à Alice.",
+    "w2": 1.2209485033653202
+  },
+  {
+    "concept_a": "Paul envoie un carnet à Nicolas.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 0.8888872515345488
+  },
+  {
+    "concept_a": "Sophie envoie un message à Alice.",
+    "concept_b": "Thomas prête une clé à Paul.",
+    "w2": 1.1916355794439915
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "concept_count": 10,
+  "realizations_per_concept": 5,
+  "ground_metric": "euclidean",
+  "group_by": "reference",
+  "w2_min": 0.3292917103725787,
+  "w2_mean": 0.43222149047973296,
+  "w2_median": 0.4411830205051578,
+  "w2_max": 0.49645074501625847,
+  "within_dispersion_mean": 0.15978961243762435
+}

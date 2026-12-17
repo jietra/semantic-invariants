@@ -1,0 +1,46 @@
+[
+  {
+    "question_count": 5,
+    "true_equivalent": 330,
+    "false_distinction": 70,
+    "true_distinct": 230,
+    "false_equivalence": 270,
+    "false_distinction_rate": 0.175,
+    "false_equivalence_rate": 0.54,
+    "accuracy": 0.6222222222222222,
+    "distinct_canonical_profiles": 3
+  },
+  {
+    "question_count": 10,
+    "true_equivalent": 160,
+    "false_distinction": 240,
+    "true_distinct": 470,
+    "false_equivalence": 30,
+    "false_distinction_rate": 0.6,
+    "false_equivalence_rate": 0.06,
+    "accuracy": 0.7,
+    "distinct_canonical_profiles": 10
+  },
+  {
+    "question_count": 15,
+    "true_equivalent": 80,
+    "false_distinction": 320,
+    "true_distinct": 500,
+    "false_equivalence": 0,
+    "false_distinction_rate": 0.8,
+    "false_equivalence_rate": 0.0,
+    "accuracy": 0.6444444444444445,
+    "distinct_canonical_profiles": 10
+  },
+  {
+    "question_count": 20,
+    "true_equivalent": 20,
+    "false_distinction": 380,
+    "true_distinct": 500,
+    "false_equivalence": 0,
+    "false_distinction_rate": 0.95,
+    "false_equivalence_rate": 0.0,
+    "accuracy": 0.5777777777777777,
+    "distinct_canonical_profiles": 10
+  }
+]

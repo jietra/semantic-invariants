@@ -1,0 +1,797 @@
+[
+  {
+    "id": 0,
+    "text": "Marie remet un dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9214285714285715,
+      "typicality": 0.8500000000000002
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.026726124191242404,
+      "typicality": 0.04999999999999999
+    },
+    "raw_score": 0.783214285714286,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      }
+    ],
+    "weight": 0.08760493890701558
+  },
+  {
+    "id": 1,
+    "text": "Marie transmet un dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9,
+      "typicality": 0.8142857142857142
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.02886751345948128,
+      "typicality": 0.04755948656056709
+    },
+    "raw_score": 0.7328571428571428,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.0819723368158668
+  },
+  {
+    "id": 2,
+    "text": "Un dossier est remis par Marie à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.807142857142857,
+      "typicality": 0.6928571428571428
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.09759000729485333,
+      "typicality": 0.09759000729485333
+    },
+    "raw_score": 0.559234693877551,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.06255212920069034
+  },
+  {
+    "id": 3,
+    "text": "Un dossier est transmis par Marie à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8214285714285714,
+      "typicality": 0.7214285714285715
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.0906326967174966,
+      "typicality": 0.09063269671749662
+    },
+    "raw_score": 0.5926020408163266,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.06628437009999257
+  },
+  {
+    "id": 4,
+    "text": "Luc reçoit un dossier de la part de Marie.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9214285714285715,
+      "typicality": 0.857142857142857
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.026726124191242404,
+      "typicality": 0.044986770542121864
+    },
+    "raw_score": 0.7897959183673469,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      }
+    ],
+    "weight": 0.08834111486421736
+  },
+  {
+    "id": 5,
+    "text": "Luc reçoit un dossier de Marie.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9142857142857145,
+      "typicality": 0.8285714285714286
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.03779644730092271,
+      "typicality": 0.07559289460184546
+    },
+    "raw_score": 0.7575510204081635,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      }
+    ],
+    "weight": 0.0847344233529651
+  },
+  {
+    "id": 6,
+    "text": "Marie confie un dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.892857142857143,
+      "typicality": 0.8142857142857142
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.04498677054212185,
+      "typicality": 0.06267831705280089
+    },
+    "raw_score": 0.7270408163265306,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      }
+    ],
+    "weight": 0.08132176271415359
+  },
+  {
+    "id": 7,
+    "text": "Un dossier est donné par Marie à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8285714285714286,
+      "typicality": 0.7285714285714285
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.10745984853711199,
+      "typicality": 0.10745984853711199
+    },
+    "raw_score": 0.6036734693877551,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.06752274360939406
+  },
+  {
+    "id": 8,
+    "text": "Marie tend un dossier à Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8714285714285713,
+      "typicality": 0.7928571428571428
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.08091735937126873,
+      "typicality": 0.09322272357358045
+    },
+    "raw_score": 0.6909183673469387,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.07728135513509247
+  },
+  {
+    "id": 9,
+    "text": "Un dossier est donné à Luc par Marie.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8571428571428571,
+      "typicality": 0.7571428571428571
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.07319250547113995,
+      "typicality": 0.07319250547114
+    },
+    "raw_score": 0.6489795918367346,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.07259037345431814
+  },
+  {
+    "id": 10,
+    "text": "Marie délègue un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.7857142857142857,
+      "naturalness": 0.8,
+      "typicality": 0.6571428571428571
+    },
+    "std": {
+      "equivalence": 0.14638501094227999,
+      "naturalness": 0.10000000000000003,
+      "typicality": 0.07867957924694433
+    },
+    "raw_score": 0.32454810495626824,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.5,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.03630170877329154
+  },
+  {
+    "id": 11,
+    "text": "Luc est le destinataire d'un dossier de Marie.",
+    "mean": {
+      "equivalence": 0.9714285714285715,
+      "naturalness": 0.7571428571428571,
+      "typicality": 0.6571428571428571
+    },
+    "std": {
+      "equivalence": 0.04879500364742665,
+      "naturalness": 0.053452248382484926,
+      "typicality": 0.05345224838248487
+    },
+    "raw_score": 0.4695256976259893,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.05251790066403841
+  },
+  {
+    "id": 12,
+    "text": "Un dossier est remis à Luc par Marie.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8142857142857143,
+      "typicality": 0.7214285714285714
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.10690449676496977,
+      "typicality": 0.11495340671022203
+    },
+    "raw_score": 0.5874489795918367,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.06570798427303609
+  },
+  {
+    "id": 13,
+    "text": "Un dossier est transmis à Luc par Marie.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8642857142857144,
+      "typicality": 0.7785714285714286
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.047559486560567084,
+      "typicality": 0.06362090102803519
+    },
+    "raw_score": 0.6729081632653062,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.07526685813592784
+  },
+  {
+    "id": 14,
+    "text": "Marie confère un dossier à Luc.",
+    "mean": {
+      "equivalence": 0.7285714285714285,
+      "naturalness": 0.7142857142857144,
+      "typicality": 0.5571428571428572
+    },
+    "std": {
+      "equivalence": 0.11126972805283737,
+      "naturalness": 0.06900655593423545,
+      "typicality": 0.07867957924694428
+    },
+    "raw_score": 0.0,
+    "judgments": [
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.5,
+        "naturalness": 0.6,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.0
+  }
+]
