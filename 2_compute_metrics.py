@@ -73,7 +73,7 @@ def normalize(x: np.ndarray) -> np.ndarray:
     norm = np.linalg.norm(x)
 
     if norm == 0:
-        raise ValueError("Embedding nul")
+        raise ValueError("Zero embedding")
 
     return x / norm
 

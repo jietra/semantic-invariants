@@ -168,8 +168,8 @@ def generate_batch(args, count: int, batch_id: int, avoid: list[str]) -> list[st
         examples = avoid[-args.avoid_limit :]
         avoid_text = (
             "\n\nNe reproduis pas exactement les formulations déjà obtenues "
-            "ci-dessous. Tu peux conserver une structure proche si nécessaire, "
-            "mais chaque chaîne doit être différente :\n- "
+            "listed below. Similar structures are fine, "
+            "but each string must be distinct:\n- "
             + "\n- ".join(examples)
         )
 
@@ -177,21 +177,19 @@ def generate_batch(args, count: int, batch_id: int, avoid: list[str]) -> list[st
         {
             "role": "system",
             "content": (
-                "Tu produis des paraphrases françaises strictes. Chaque phrase "
-                "doit conserver exactement le même contenu propositionnel, les "
-                "mêmes participants et rôles, le même objet, la même polarité et "
-                "la même temporalité. Varie la syntaxe, la voix, la focalisation "
-                "et le lexique sans ajouter ni retirer d'information. Réponds "
-                "uniquement avec un objet JSON de la forme "
+                "Generate strict English paraphrases. Preserve propositional content, "
+                "participants, semantic roles, object, polarity, and tense. "
+                "Vary voice, syntax, focus, and vocabulary without adding information. "
+                "Return only JSON in the form "
                 '{"paraphrases":["...","..."]}.'
             ),
         },
         {
             "role": "user",
             "content": (
-                f"Phrase source : {args.sentence}\n\n"
-                f"Génère exactement {count} paraphrases strictes, grammaticales "
-                f"et distinctes.{avoid_text}"
+                f"Source sentence: {args.sentence}\n\n"
+                f"Generate exactly {count} strict, grammatical paraphrases "
+                f"and distinct paraphrases.{avoid_text}"
             ),
         },
     ]
@@ -233,7 +231,7 @@ def get_or_generate_paraphrases(args) -> list[str]:
                     collected.append(text)
 
             print(
-                f"Reprise depuis le cache : "
+                f"Resuming from cache: "
                 f"{len(collected)}/{args.count}"
             )
 
@@ -345,19 +343,19 @@ def get_or_generate_paraphrases(args) -> list[str]:
 
     if not collected:
         raise RuntimeError(
-            "Aucune paraphrase valide générée."
+            "No valid paraphrases were generated."
         )
 
     if len(collected) < args.count:
         print(
             "\nATTENTION : objectif non atteint. "
             f"{len(collected)}/{args.count} "
-            "paraphrases uniques obtenues."
+            "paraunique sentences obtenues."
         )
 
     else:
         print(
-            f"\nObjectif atteint : "
+            f"\nTarget reached: "
             f"{len(collected)}/{args.count}"
         )
 
@@ -461,7 +459,7 @@ def parse_judgments(obj: Any, n: int) -> dict[int, dict[str, float]]:
     received = set(parsed)
     if received != expected:
         raise ValueError(
-            "Jugement incomplet. "
+            "Judging incomplet. "
             f"IDs attendus={sorted(expected)}, reçus={sorted(received)}. "
             f"Réponse={json.dumps(obj, ensure_ascii=False)[:1500]}"
         )
@@ -475,21 +473,20 @@ def judge_batch(args, texts: list[str], run: int, batch_id: int) -> dict[int, di
         {
             "role": "system",
             "content": (
-                "Tu es un modèle de décision qui évalue des paraphrases françaises. "
-                "Pour chaque ID, retourne equivalence, naturalness et typicality, "
-                "chacun entre 0 et 1. equivalence mesure la conservation stricte du "
-                "contenu propositionnel. naturalness mesure le naturel grammatical. "
-                "typicality mesure la plausibilité relative qu'une personne choisisse "
-                "cette formulation pour exprimer exactement ce contenu. Réponds "
-                "uniquement en JSON, idéalement sous la forme "
+                "You are a semantic judge evaluating English paraphrases. "
+                "For each ID return equivalence, naturalness, and typicality in [0,1]. "
+                "Equivalence means strict propositional preservation. Naturalness "
+                "measures grammatical fluency; typicality is the relative plausibility "
+                "of choosing the wording to express the same content. "
+                "Return only JSON, preferably "
                 '{"0":{"equivalence":1.0,"naturalness":0.9,"typicality":0.8}}.'
             ),
         },
         {
             "role": "user",
             "content": (
-                f"Phrase source : {args.sentence}\n\n"
-                f"Candidates :\n{displayed}"
+                f"Source sentence: {args.sentence}\n\n"
+                f"Candidates:\n{displayed}"
             ),
         },
     ]
@@ -533,11 +530,11 @@ def get_or_compute_judgments(args, paraphrases: list[str]) -> list[list[dict[str
             if len(cached_run) == len(paraphrases):
                 runs.append(cached_run)
         if runs:
-            print(f"Réutilisation de {len(runs)} jugements en cache")
+            print(f"Reusing {len(runs)} cached judgments")
 
     while len(runs) < args.judge_runs:
         run = len(runs)
-        print(f"Jugement {run + 1}/{args.judge_runs}")
+        print(f"Judging {run + 1}/{args.judge_runs}")
 
         rng = random.Random(args.seed + 7919 * run)
         order = list(range(len(paraphrases)))
@@ -560,7 +557,7 @@ def get_or_compute_judgments(args, paraphrases: list[str]) -> list[list[dict[str
             )
 
         if any(item is None for item in run_result):
-            raise RuntimeError("Jugement global incomplet malgré les validations")
+            raise RuntimeError("Judging global incomplet malgré les validations")
 
         runs.append(run_result)  # type: ignore[arg-type]
         atomic_json_write(
@@ -632,7 +629,7 @@ def aggregate_judgments(args, paraphrases: list[str], runs: list[list[dict[str, 
 # -----------------------------
 
 def embed(args, paraphrases: list[str]):
-    print(f"Encodage avec {args.embedding_model}")
+    print(f"Encoding with {args.embedding_model}")
     encoder = SentenceTransformer(args.embedding_model, device=args.device)
     X = encoder.encode(
         ["query: " + text for text in paraphrases],
@@ -714,7 +711,7 @@ def make_plots(
             s=35 + 2200 * weights[mask],
             alpha=0.68,
             color=color,
-            label="bruit" if label == -1 else f"bucket {label}",
+            label="noise" if label == -1 else f"bucket {label}",
         )
     ax.scatter(
         [source_2d[0]],
@@ -722,10 +719,10 @@ def make_plots(
         marker="*",
         s=300,
         color="black",
-        label="phrase source",
+        label="source sentence",
         zorder=10,
     )
-    ax.set_title("Distribution pondérée des paraphrases (projection PCA)")
+    ax.set_title("Weighted paraphrase distribution (PCA projection)")
     ax.set_xlabel("PCA 1")
     ax.set_ylabel("PCA 2")
     ax.grid(alpha=0.2)
@@ -743,8 +740,8 @@ def make_plots(
     ]
     fig, ax = plt.subplots(figsize=(12, 8))
     ax.barh(names, [weights[i] for i in top])
-    ax.set_xlabel("Poids normalisé")
-    ax.set_title("Paraphrases les plus pondérées")
+    ax.set_xlabel("Normalized weight")
+    ax.set_title("Highest-weight paraphrases")
     fig.tight_layout()
     fig.savefig(output_dir / "weighted_paraphrases.png", dpi=200)
     plt.close(fig)
@@ -761,9 +758,9 @@ def make_plots(
         capsize=2,
     )
     ax.set_ylim(-0.02, 1.02)
-    ax.set_xlabel("ID de paraphrase")
-    ax.set_ylabel("Typicalité moyenne ± écart-type")
-    ax.set_title("Stabilité du modèle de décision")
+    ax.set_xlabel("Paraphrase ID")
+    ax.set_ylabel("Mean typicality ± standard deviation")
+    ax.set_title("Judge stability")
     ax.grid(alpha=0.2)
     fig.tight_layout()
     fig.savefig(output_dir / "judge_stability.png", dpi=200)
@@ -773,9 +770,9 @@ def make_plots(
     fig, ax = plt.subplots(figsize=(8, 5))
     ax.plot(np.arange(1, len(cumulative) + 1), cumulative)
     ax.axhline(0.8, color="black", linestyle="--", linewidth=1)
-    ax.set_xlabel("Nombre de paraphrases")
-    ax.set_ylabel("Masse cumulée")
-    ax.set_title("Concentration de la mesure pondérée")
+    ax.set_xlabel("Number of paraphrases")
+    ax.set_ylabel("Cumulative mass")
+    ax.set_title("Concentration of weighted measure")
     ax.grid(alpha=0.2)
     fig.tight_layout()
     fig.savefig(output_dir / "weighted_cumulative_mass.png", dpi=200)
@@ -895,7 +892,7 @@ def main():
     )
 
     print(json.dumps(summary, ensure_ascii=False, indent=2))
-    print(f"Résultats: {args.output_dir.resolve()}")
+    print(f"Results: {args.output_dir.resolve()}")
 
 
 if __name__ == "__main__":

@@ -282,7 +282,7 @@ def main():
     )
 
     ax.set_title(
-        f"Distances W2 entre concepts\n"
+        f"Inter-concept W2 distances\n"
         f"Spearman={spearman.statistic:.3f} | "
         f"Pearson={pearson.statistic:.3f}"
     )
@@ -325,15 +325,15 @@ def main():
     ax.set_ylim(-lim, lim)
 
     ax.set_xlabel(
-        f"Distances standardisées — {args.name_a}"
+        f"Standardized distances — {args.name_a}"
     )
 
     ax.set_ylabel(
-        f"Distances standardisées — {args.name_b}"
+        f"Standardized distances — {args.name_b}"
     )
 
     ax.set_title(
-        "Comparaison après suppression de l'échelle"
+        "Comparison after standardization"
     )
 
     ax.grid(alpha=0.25)
@@ -370,15 +370,15 @@ def main():
     )
 
     ax.set_xlabel(
-        f"Rang des distances — {args.name_a}"
+        f"Distance rank — {args.name_a}"
     )
 
     ax.set_ylabel(
-        f"Rang des distances — {args.name_b}"
+        f"Distance rank — {args.name_b}"
     )
 
     ax.set_title(
-        f"Ordre relatif des distances\n"
+        f"Relative distance rankings\n"
         f"Spearman={spearman.statistic:.3f}"
     )
 
@@ -421,7 +421,7 @@ def main():
     ax.set_ylabel("Spearman")
 
     ax.set_title(
-        "Stabilité du profil de voisinage par concept"
+        "Per-concept neighborhood stability"
     )
 
     ax.set_xticks(indices)
@@ -462,7 +462,7 @@ def main():
     ax.set_xlabel("Concept")
 
     ax.set_title(
-        "Accord sur le plus proche voisin "
+        "Nearest-neighbor agreement "
         f"({sum(top1_matches)}/{n})"
     )
 

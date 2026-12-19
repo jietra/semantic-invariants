@@ -52,7 +52,7 @@ def main():
     #]
 
     print(f"{len(sentences)} phrases")
-    print(f"Chargement du modèle : {args.model}")
+    print(f"Loading model: {args.model}")
 
     # ------------------------------------------------------------
     # Sentence embeddings
@@ -92,7 +92,7 @@ def main():
             )
             f.write("\n")
 
-    print(f"Écrit : {args.output}")
+    print(f"Saved: {args.output}")
 
 
 if __name__ == "__main__":

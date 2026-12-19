@@ -27,7 +27,7 @@ def load_jsonl(path: Path) -> list[dict]:
             row['_x'] = np.asarray(row['embedding'], dtype=np.float64)
             rows.append(row)
     if not rows:
-        raise ValueError('Dataset vide')
+        raise ValueError('Empty dataset')
     dims = {r['_x'].shape for r in rows}
     if len(dims) != 1:
         raise ValueError(f'Dimensions incompatibles: {dims}')
@@ -37,7 +37,7 @@ def load_jsonl(path: Path) -> list[dict]:
 def normalize_rows(X: np.ndarray) -> np.ndarray:
     norms = np.linalg.norm(X, axis=1, keepdims=True)
     if np.any(norms == 0):
-        raise ValueError('Embedding nul')
+        raise ValueError('Zero embedding')
     return X / norms
 
 
@@ -116,14 +116,14 @@ def plot_outputs(outdir: Path, keys: list[str], M: np.ndarray, dispersions: dict
 
     fig, ax = plt.subplots(figsize=(7,5))
     ax.hist(tri, bins=min(30, max(5, len(tri)//3)))
-    ax.set_xlabel('Distance W2 inter-concepts')
-    ax.set_ylabel('Nombre de paires')
-    ax.set_title('Distribution des distances entre concepts')
+    ax.set_xlabel('Inter-concept W2 distance')
+    ax.set_ylabel('Number of pairs')
+    ax.set_title('Distribution of inter-concept distances')
     fig.tight_layout(); fig.savefig(outdir/'w2_histogram.png', dpi=180); plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(8,7))
     im = ax.imshow(M, cmap='viridis')
-    ax.set_title('Matrice W2 entre concepts')
+    ax.set_title('Inter-concept W2 matrix')
     ax.set_xlabel('Concept'); ax.set_ylabel('Concept')
     if len(keys) <= 30:
         ax.set_xticks(range(len(keys)), keys, rotation=90, fontsize=7)
@@ -134,8 +134,8 @@ def plot_outputs(outdir: Path, keys: list[str], M: np.ndarray, dispersions: dict
     fig, ax = plt.subplots(figsize=(8,4.5))
     vals = [dispersions[k] for k in keys]
     ax.bar(range(len(keys)), vals)
-    ax.set_xlabel('Concept'); ax.set_ylabel('Dispersion intra-concept')
-    ax.set_title('Dispersion des réalisations de chaque concept')
+    ax.set_xlabel('Concept'); ax.set_ylabel('Within-concept dispersion')
+    ax.set_title('Dispersion of concept realizations')
     if len(keys) <= 30:
         ax.set_xticks(range(len(keys)), keys, rotation=90, fontsize=7)
     fig.tight_layout(); fig.savefig(outdir/'within_concept_dispersion.png', dpi=180); plt.close(fig)
@@ -150,8 +150,8 @@ def plot_outputs(outdir: Path, keys: list[str], M: np.ndarray, dispersions: dict
     fig, ax = plt.subplots(figsize=(8,4.5))
     ax.bar(range(len(keys)), ratios)
     ax.axhline(1.0, color='black', linestyle='--', linewidth=1)
-    ax.set_ylabel('W2 voisin le + proche / dispersion intra')
-    ax.set_title('Séparation locale des concepts')
+    ax.set_ylabel('Nearest-neighbor W2 / within dispersion')
+    ax.set_title('Local concept separation')
     if len(keys) <= 30:
         ax.set_xticks(range(len(keys)), keys, rotation=90, fontsize=7)
     fig.tight_layout(); fig.savefig(outdir/'local_separation_ratio.png', dpi=180); plt.close(fig)
@@ -173,10 +173,10 @@ def main():
     concepts=build_concepts(rows,args.group_by,variants)
     keys=sorted(concepts)
     if len(keys)<2:
-        raise ValueError('Il faut au moins deux concepts')
+        raise ValueError('At least two concepts are required')
     sizes={len(concepts[k]['X']) for k in keys}
     if len(sizes)!=1:
-        raise ValueError(f'Nombre de réalisations différent selon les concepts: {sizes}')
+        raise ValueError(f'Unequal realization counts across concepts: {sizes}')
 
     n=len(keys); M=np.zeros((n,n),dtype=np.float64)
     pair_rows=[]

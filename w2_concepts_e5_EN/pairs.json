@@ -1,0 +1,227 @@
+[
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Claire brings a book to Nicolas.",
+    "w2": 0.6206130847092128
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Emma lends a photograph to Sophie.",
+    "w2": 0.5416062285081983
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Julien brings a parcel to Thomas.",
+    "w2": 0.6076692101675546
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Luc gives a report to Julien.",
+    "w2": 0.608450218428807
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Marie gives a file to Luc.",
+    "w2": 0.6181721330028027
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Nicolas shows a letter to Luc.",
+    "w2": 0.585274009552967
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Paul sends a notebook to Nicolas.",
+    "w2": 0.6282784337865008
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.4927273572561729
+  },
+  {
+    "concept_a": "Alice shows a plan to Emma.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.627494829217938
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Emma lends a photograph to Sophie.",
+    "w2": 0.6222546723088235
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Julien brings a parcel to Thomas.",
+    "w2": 0.5345537487450301
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Luc gives a report to Julien.",
+    "w2": 0.5786381145898335
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Marie gives a file to Luc.",
+    "w2": 0.5670007252817334
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Nicolas shows a letter to Luc.",
+    "w2": 0.489326647477674
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Paul sends a notebook to Nicolas.",
+    "w2": 0.47272550575698175
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.6048203516842524
+  },
+  {
+    "concept_a": "Claire brings a book to Nicolas.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.6141582047133924
+  },
+  {
+    "concept_a": "Emma lends a photograph to Sophie.",
+    "concept_b": "Julien brings a parcel to Thomas.",
+    "w2": 0.6053819957717207
+  },
+  {
+    "concept_a": "Emma lends a photograph to Sophie.",
+    "concept_b": "Luc gives a report to Julien.",
+    "w2": 0.6604080344739474
+  },
+  {
+    "concept_a": "Emma lends a photograph to Sophie.",
+    "concept_b": "Marie gives a file to Luc.",
+    "w2": 0.6190202821856627
+  },
+  {
+    "concept_a": "Emma lends a photograph to Sophie.",
+    "concept_b": "Nicolas shows a letter to Luc.",
+    "w2": 0.6410438974207842
+  },
+  {
+    "concept_a": "Emma lends a photograph to Sophie.",
+    "concept_b": "Paul sends a notebook to Nicolas.",
+    "w2": 0.6420851163128255
+  },
+  {
+    "concept_a": "Emma lends a photograph to Sophie.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.5442629323458759
+  },
+  {
+    "concept_a": "Emma lends a photograph to Sophie.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.5825296925513134
+  },
+  {
+    "concept_a": "Julien brings a parcel to Thomas.",
+    "concept_b": "Luc gives a report to Julien.",
+    "w2": 0.5075082999861024
+  },
+  {
+    "concept_a": "Julien brings a parcel to Thomas.",
+    "concept_b": "Marie gives a file to Luc.",
+    "w2": 0.5907663683706835
+  },
+  {
+    "concept_a": "Julien brings a parcel to Thomas.",
+    "concept_b": "Nicolas shows a letter to Luc.",
+    "w2": 0.5312005023045588
+  },
+  {
+    "concept_a": "Julien brings a parcel to Thomas.",
+    "concept_b": "Paul sends a notebook to Nicolas.",
+    "w2": 0.5193975028652564
+  },
+  {
+    "concept_a": "Julien brings a parcel to Thomas.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.5912818462553957
+  },
+  {
+    "concept_a": "Julien brings a parcel to Thomas.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.5053553390206944
+  },
+  {
+    "concept_a": "Luc gives a report to Julien.",
+    "concept_b": "Marie gives a file to Luc.",
+    "w2": 0.45930546550490353
+  },
+  {
+    "concept_a": "Luc gives a report to Julien.",
+    "concept_b": "Nicolas shows a letter to Luc.",
+    "w2": 0.43067048077930775
+  },
+  {
+    "concept_a": "Luc gives a report to Julien.",
+    "concept_b": "Paul sends a notebook to Nicolas.",
+    "w2": 0.5375524226891488
+  },
+  {
+    "concept_a": "Luc gives a report to Julien.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.6122717125929432
+  },
+  {
+    "concept_a": "Luc gives a report to Julien.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.6238607096777713
+  },
+  {
+    "concept_a": "Marie gives a file to Luc.",
+    "concept_b": "Nicolas shows a letter to Luc.",
+    "w2": 0.4793587801029182
+  },
+  {
+    "concept_a": "Marie gives a file to Luc.",
+    "concept_b": "Paul sends a notebook to Nicolas.",
+    "w2": 0.5658920088902626
+  },
+  {
+    "concept_a": "Marie gives a file to Luc.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.6192839695528811
+  },
+  {
+    "concept_a": "Marie gives a file to Luc.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.6038334898983627
+  },
+  {
+    "concept_a": "Nicolas shows a letter to Luc.",
+    "concept_b": "Paul sends a notebook to Nicolas.",
+    "w2": 0.41564707556576097
+  },
+  {
+    "concept_a": "Nicolas shows a letter to Luc.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.5260074213729738
+  },
+  {
+    "concept_a": "Nicolas shows a letter to Luc.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.5865746871855905
+  },
+  {
+    "concept_a": "Paul sends a notebook to Nicolas.",
+    "concept_b": "Sophie sends a message to Alice.",
+    "w2": 0.5495903783501616
+  },
+  {
+    "concept_a": "Paul sends a notebook to Nicolas.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.5267698635140686
+  },
+  {
+    "concept_a": "Sophie sends a message to Alice.",
+    "concept_b": "Thomas lends a key to Paul.",
+    "w2": 0.6207003893087564
+  }
+]

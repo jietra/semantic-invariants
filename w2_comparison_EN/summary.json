@@ -1,0 +1,17 @@
+{
+  "n_concepts": 10,
+  "n_pairwise_distances": 45,
+  "spearman": 0.7604743083003952,
+  "spearman_pvalue": 1.3549422220058646e-09,
+  "pearson": 0.852497893805541,
+  "pearson_pvalue": 1.0823839130463338e-13,
+  "pearson_zscore": 0.8524978938055409,
+  "affine_slope_B_from_A": 0.30224054359720326,
+  "affine_intercept_B_from_A": 0.24580517433598467,
+  "affine_r2": 0.7267526589428835,
+  "nearest_neighbor_agreement": 0.7,
+  "top3_overlap_mean": 0.7333333333333334,
+  "row_spearman_mean": 0.7166666666666667,
+  "row_spearman_min": 0.26666666666666666,
+  "row_spearman_max": 0.9333333333333332
+}

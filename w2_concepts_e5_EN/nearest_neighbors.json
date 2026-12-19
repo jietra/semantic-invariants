@@ -1,0 +1,62 @@
+[
+  {
+    "concept": "Alice shows a plan to Emma.",
+    "nearest": "Sophie sends a message to Alice.",
+    "w2": 0.4927273572561729,
+    "within_dispersion": 0.15392576492617388
+  },
+  {
+    "concept": "Claire brings a book to Nicolas.",
+    "nearest": "Paul sends a notebook to Nicolas.",
+    "w2": 0.47272550575698175,
+    "within_dispersion": 0.188377511624117
+  },
+  {
+    "concept": "Emma lends a photograph to Sophie.",
+    "nearest": "Alice shows a plan to Emma.",
+    "w2": 0.5416062285081983,
+    "within_dispersion": 0.22335767326727243
+  },
+  {
+    "concept": "Julien brings a parcel to Thomas.",
+    "nearest": "Thomas lends a key to Paul.",
+    "w2": 0.5053553390206944,
+    "within_dispersion": 0.17587237913692644
+  },
+  {
+    "concept": "Luc gives a report to Julien.",
+    "nearest": "Nicolas shows a letter to Luc.",
+    "w2": 0.43067048077930775,
+    "within_dispersion": 0.17114294365672408
+  },
+  {
+    "concept": "Marie gives a file to Luc.",
+    "nearest": "Luc gives a report to Julien.",
+    "w2": 0.45930546550490353,
+    "within_dispersion": 0.1917880839248299
+  },
+  {
+    "concept": "Nicolas shows a letter to Luc.",
+    "nearest": "Paul sends a notebook to Nicolas.",
+    "w2": 0.41564707556576097,
+    "within_dispersion": 0.15249463508962438
+  },
+  {
+    "concept": "Paul sends a notebook to Nicolas.",
+    "nearest": "Nicolas shows a letter to Luc.",
+    "w2": 0.41564707556576097,
+    "within_dispersion": 0.2129613699594884
+  },
+  {
+    "concept": "Sophie sends a message to Alice.",
+    "nearest": "Alice shows a plan to Emma.",
+    "w2": 0.4927273572561729,
+    "within_dispersion": 0.20362027271432517
+  },
+  {
+    "concept": "Thomas lends a key to Paul.",
+    "nearest": "Julien brings a parcel to Thomas.",
+    "w2": 0.5053553390206944,
+    "within_dispersion": 0.23102827132312304
+  }
+]

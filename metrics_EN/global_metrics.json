@@ -1,0 +1,13 @@
+{
+  "roc_auc_semantic_break": 0.6645,
+  "average_precision_semantic_break": 0.8196777974728422,
+  "positive_distance_mean": 0.03570803571512824,
+  "negative_distance_mean": 0.15554796491739695,
+  "orbit_count": 100,
+  "perfect_reference_separation_rate": 0.0,
+  "reference_margin_mean": -0.046863038659575834,
+  "reference_margin_min": -0.0859332600000049,
+  "positive_pairwise_distance_mean": 0.04562242874135263,
+  "positive_centroid_radius_mean": 0.018439984334115294,
+  "positive_orbit_silhouette_cosine": -0.19999999999999893
+}

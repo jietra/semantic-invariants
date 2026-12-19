@@ -11,35 +11,27 @@ from collections import defaultdict
 from pathlib import Path
 
 QUESTIONS = [
-    # Batch 1: coarse event features
-    {"id":"q01_event_asserted","question":"L'événement principal est-il affirmé comme ayant lieu ? Répondre oui, non, incertain ou non_applicable."},
-    {"id":"q02_temporal_region","question":"La temporalité principale est-elle passée, présente, future, indéterminée ou non_applicable ?"},
-    {"id":"q03_event_family","question":"Quelle famille décrit le mieux l'événement principal ? Répondre transfert, communication, perception, mouvement, état, autre ou non_applicable."},
-    {"id":"q04_participant_count","question":"Combien de participants humains distincts sont explicitement mentionnés ? Répondre par un entier ou indéterminé."},
-    {"id":"q05_object_present","question":"Un objet ou contenu transmis/montré est-il explicitement mentionné ? Répondre oui, non ou indéterminé."},
-
-    # Batch 2: semantic roles and event identity
-    {"id":"q06_action","question":"Donner le lemme français de l'action principale, en un seul mot, ou indéterminé."},
-    {"id":"q07_agent","question":"Qui est l'agent, c'est-à-dire l'initiateur de l'action principale ? Répondre par le nom exact, impersonnel, indéterminé ou non_applicable."},
-    {"id":"q08_recipient","question":"Qui est le destinataire ou bénéficiaire de l'action principale ? Répondre par le nom exact, indéterminé ou non_applicable."},
-    {"id":"q09_theme","question":"Quel est l'objet, thème ou contenu principal de l'action ? Répondre par un groupe nominal canonique court, indéterminé ou non_applicable."},
-    {"id":"q10_role_relation","question":"Quelle relation de rôles est exprimée ? Répondre sous la forme agent_vers_destinataire, destinataire_depuis_agent, sans_direction ou indéterminé."},
-
-    # Batch 3: entailments / resulting situation
-    {"id":"q11_recipient_gets_theme","question":"La phrase implique-t-elle que le destinataire reçoit ou obtient le thème ? Répondre oui, non, incertain ou non_applicable."},
-    {"id":"q12_agent_loses_control","question":"La phrase implique-t-elle que l'agent cesse de contrôler ou posséder le thème ? Répondre oui, non, incertain ou non_applicable."},
-    {"id":"q13_completed","question":"L'événement est-il présenté comme accompli ou effectif ? Répondre oui, non, incertain ou non_applicable."},
-    {"id":"q14_volitional","question":"L'action est-elle présentée comme volontaire ? Répondre oui, non, incertain ou non_applicable."},
-    {"id":"q15_world_change","question":"La phrase décrit-elle un changement d'état ou de relation dans le monde ? Répondre oui, non, incertain ou non_applicable."},
-
-    # Batch 4: controls and finer distinctions
-    {"id":"q16_passive_voice","question":"La phrase est-elle à la voix passive ? Répondre oui, non ou indéterminé."},
-    {"id":"q17_focus","question":"Quel élément est mis au premier plan grammaticalement ? Répondre agent, destinataire, theme, evenement ou indéterminé."},
-    {"id":"q18_explicit_negation","question":"La phrase contient-elle une négation explicite portant sur l'événement principal ? Répondre oui, non ou indéterminé."},
-    {"id":"q19_same_reference_event","question":"Résumer l'événement sous forme canonique action(agent,theme,destinataire), sans ajouter d'information, ou indéterminé."},
-    {"id":"q20_truth_commitment","question":"Quel engagement de vérité porte la phrase ? Répondre affirme, nie, projette_futur, hypothese, incertain ou non_applicable."},
+    {'id': 'q01_event_asserted', 'question': 'Is the main event asserted to occur? Answer yes, no, uncertain, or not_applicable.'},
+    {'id': 'q02_temporal_region', 'question': 'Is the main tense past, present, future, unspecified, or not_applicable?'},
+    {'id': 'q03_event_family', 'question': 'What event family fits best? Answer transfer, communication, perception, movement, state, other, or not_applicable.'},
+    {'id': 'q04_participant_count', 'question': 'How many distinct human participants are explicitly named? Answer an integer or unknown.'},
+    {'id': 'q05_object_present', 'question': 'Is a transferred or shown object/content explicitly mentioned? Answer yes, no, or unknown.'},
+    {'id': 'q06_action', 'question': 'Give the English lemma of the main action, one word, or unknown.'},
+    {'id': 'q07_agent', 'question': 'Who initiates the main action? Answer exact name, impersonal, unknown, or not_applicable.'},
+    {'id': 'q08_recipient', 'question': 'Who receives or benefits from the action? Answer exact name, unknown, or not_applicable.'},
+    {'id': 'q09_theme', 'question': 'What is the main object or theme? Answer a short canonical noun phrase, unknown, or not_applicable.'},
+    {'id': 'q10_role_relation', 'question': 'Which role relation is expressed? Answer agent_to_recipient, recipient_from_agent, undirected, or unknown.'},
+    {'id': 'q11_recipient_gets_theme', 'question': 'Does the sentence entail that the recipient obtains the theme? Answer yes, no, uncertain, or not_applicable.'},
+    {'id': 'q12_agent_loses_control', 'question': 'Does the agent cease to own or control the theme? Answer yes, no, uncertain, or not_applicable.'},
+    {'id': 'q13_completed', 'question': 'Is the event presented as completed or actual? Answer yes, no, uncertain, or not_applicable.'},
+    {'id': 'q14_volitional', 'question': 'Is the action presented as voluntary? Answer yes, no, uncertain, or not_applicable.'},
+    {'id': 'q15_world_change', 'question': 'Does the sentence describe a change in the world? Answer yes, no, uncertain, or not_applicable.'},
+    {'id': 'q16_passive_voice', 'question': 'Is the sentence in passive voice? Answer yes, no, or unknown.'},
+    {'id': 'q17_focus', 'question': 'Which element is grammatically foregrounded? Answer agent, recipient, theme, event, or unknown.'},
+    {'id': 'q18_explicit_negation', 'question': 'Does the sentence explicitly negate the main event? Answer yes, no, or unknown.'},
+    {'id': 'q19_same_reference_event', 'question': 'Summarize the event as action(agent,theme,recipient), without adding information, or unknown.'},
+    {'id': 'q20_truth_commitment', 'question': 'What truth commitment is expressed? Answer asserted, denied, projected_future, hypothetical, uncertain, or not_applicable.'},
 ]
-
 
 def load_jsonl(path: Path) -> list[dict]:
     rows = []
@@ -63,9 +55,9 @@ def dump_jsonl(path: Path, rows: list[dict]) -> None:
 
 def normalize_answer(value) -> str:
     if value is None:
-        return "indéterminé"
+        return "unknown"
     if isinstance(value, bool):
-        return "oui" if value else "non"
+        return "yes" if value else "no"
     s = str(value).strip().lower()
     s = " ".join(s.split())
     return s.rstrip(".")
@@ -87,15 +79,15 @@ def make_prompt(sentence: str) -> list[dict]:
         {
             "role": "system",
             "content": (
-                "Tu es un instrument de mesure sémantique. Analyse uniquement ce que la phrase "
-                "affirme explicitement ou implique directement. N'utilise pas de scénario inventé. "
-                "Réponds avec un objet JSON contenant exactement les clés demandées. "
-                "Les réponses doivent être courtes, canoniques, en minuscules, sans explication."
+                "You are a semantic observation instrument. Analyze only what the sentence "
+                "explicitly asserts or directly entails. Do not invent scenarios. "
+                "Return a JSON object with exactly the requested keys. "
+                "Answers must be short, canonical, lowercase, and without explanation."
             ),
         },
         {
             "role": "user",
-            "content": f"PHRASE:\n{sentence}\n\nEXPÉRIENCES:\n{qtext}",
+            "content": f"SENTENCE:\n{sentence}\n\nQUESTIONS:\n{qtext}",
         },
     ]
 
@@ -140,7 +132,7 @@ def observe(rows: list[dict], args) -> list[dict]:
 
     unique_sentences = list(dict.fromkeys(row["sentence"] for row in rows))
     missing = [s for s in unique_sentences if s not in cache]
-    print(f"{len(unique_sentences)} phrases uniques, {len(missing)} à observer")
+    print(f"{len(unique_sentences)} unique sentences, {len(missing)} to observe")
 
     for idx, sentence in enumerate(missing, 1):
         for attempt in range(args.retries + 1):
@@ -154,7 +146,7 @@ def observe(rows: list[dict], args) -> list[dict]:
                     raise RuntimeError(f"Échec pour: {sentence}") from exc
                 time.sleep(1.0 * (attempt + 1))
         if idx % 10 == 0 or idx == len(missing):
-            print(f"Observé {idx}/{len(missing)}")
+            print(f"Observed {idx}/{len(missing)}")
         if idx % 25 == 0:
             dump_jsonl(args.cache, [{"sentence": s, "answers": a} for s, a in cache.items()])
 
@@ -240,22 +232,22 @@ def plot(summary: list[dict], output: Path) -> None:
     profiles = [x["distinct_canonical_profiles"] for x in summary]
 
     fig, axes = plt.subplots(1, 2, figsize=(12, 4.8))
-    axes[0].plot(ks, fer, marker="o", label="Fausse équivalence")
-    axes[0].plot(ks, fdr, marker="o", label="Fausse distinction")
-    axes[0].plot(ks, acc, marker="o", label="Exactitude")
-    axes[0].set_xlabel("Nombre d'expériences")
-    axes[0].set_ylabel("Taux")
+    axes[0].plot(ks, fer, marker="o", label="False equivalence")
+    axes[0].plot(ks, fdr, marker="o", label="False distinction")
+    axes[0].plot(ks, acc, marker="o", label="Accuracy")
+    axes[0].set_xlabel("Number of questions")
+    axes[0].set_ylabel("Rate")
     axes[0].set_ylim(-0.02, 1.02)
     axes[0].set_xticks(ks)
-    axes[0].set_title("Résolution observationnelle")
+    axes[0].set_title("Observational resolution")
     axes[0].legend()
     axes[0].grid(alpha=0.25)
 
     axes[1].plot(ks, profiles, marker="o")
-    axes[1].set_xlabel("Nombre d'expériences")
-    axes[1].set_ylabel("Profils canoniques distincts")
+    axes[1].set_xlabel("Number of questions")
+    axes[1].set_ylabel("Distinct canonical profiles")
     axes[1].set_xticks(ks)
-    axes[1].set_title("Raffinement du quotient empirique")
+    axes[1].set_title("Refinement of empirical quotient")
     axes[1].grid(alpha=0.25)
 
     fig.tight_layout()

@@ -63,7 +63,7 @@ def save_figure(
         bbox_inches="tight",
     )
     plt.close(fig)
-    print(f"Écrit : {path}")
+    print(f"Saved: {path}")
 
 
 def plot_distance_distribution(
@@ -96,10 +96,10 @@ def plot_distance_distribution(
     )
 
     axes[0].set_title(
-        "Distribution des distances à la référence"
+        "Distribution of distances to the reference"
     )
-    axes[0].set_xlabel("Distance cosinus")
-    axes[0].set_ylabel("Densité")
+    axes[0].set_xlabel("Cosine distance")
+    axes[0].set_ylabel("Density")
 
     sns.boxplot(
         data=data,
@@ -128,10 +128,10 @@ def plot_distance_distribution(
     )
 
     axes[1].set_title(
-        "Distances positives versus négatives"
+        "Meaning-preserving vs. meaning-changing distances"
     )
     axes[1].set_xlabel("")
-    axes[1].set_ylabel("Distance cosinus")
+    axes[1].set_ylabel("Cosine distance")
 
     save_figure(
         fig,
@@ -182,7 +182,7 @@ def plot_distances_by_variant(
     ax.text(
         0.01,
         0.98,
-        "Transformations positives",
+        "Meaning-preserving transformations",
         transform=ax.transAxes,
         ha="left",
         va="top",
@@ -191,17 +191,17 @@ def plot_distances_by_variant(
     ax.text(
         0.99,
         0.98,
-        "Transformations négatives",
+        "Meaning-changing transformations",
         transform=ax.transAxes,
         ha="right",
         va="top",
     )
 
     ax.set_title(
-        "Distance à la référence par transformation"
+        "Distance to reference by transformation"
     )
     ax.set_xlabel("Transformation")
-    ax.set_ylabel("Distance cosinus")
+    ax.set_ylabel("Cosine distance")
     ax.tick_params(axis="x", rotation=35)
 
     handles, labels = ax.get_legend_handles_labels()
@@ -209,7 +209,7 @@ def plot_distances_by_variant(
         ax.legend(
             handles[:2],
             labels[:2],
-            title="Classe",
+            title="Class",
         )
 
     save_figure(
@@ -253,13 +253,13 @@ def plot_orbit_margins(
     )
 
     axes[0].set_title(
-        "Marge de séparation pour chaque orbite"
+        "Separation margin for each orbit"
     )
     axes[0].set_xlabel(
-        "Orbites triées par marge"
+        "Orbits sorted by margin"
     )
     axes[0].set_ylabel(
-        "min(négatifs) - max(positifs)"
+        "min(changed) - max(preserved)"
     )
 
     sns.histplot(
@@ -279,13 +279,13 @@ def plot_orbit_margins(
     )
 
     axes[1].set_title(
-        "Distribution des marges"
+        "Distribution of margins"
     )
     axes[1].set_xlabel(
-        "Marge de séparation"
+        "Separation margin"
     )
     axes[1].set_ylabel(
-        "Nombre d'orbites"
+        "Number of orbits"
     )
 
     save_figure(
@@ -316,17 +316,17 @@ def plot_orbit_compactness(
         ax=ax,
     )
     colorbar.set_label(
-        "Marge de séparation"
+        "Separation margin"
     )
 
     ax.set_title(
-        "Compacité des orbites positives"
+        "Compactness of meaning-preserving orbits"
     )
     ax.set_xlabel(
-        "Distance positive moyenne par paire"
+        "Mean pairwise distance (preserved)"
     )
     ax.set_ylabel(
-        "Rayon moyen autour du centroïde"
+        "Mean distance to centroid"
     )
 
     save_figure(
@@ -391,7 +391,7 @@ def plot_transformation_coherence(
 
     axes[0].set_ylim(0, 1)
     axes[0].set_title(
-        "Concentration des déplacements"
+        "Displacement concentration"
     )
     axes[0].set_xlabel("Transformation")
     axes[0].set_ylabel(
@@ -419,11 +419,11 @@ def plot_transformation_coherence(
     )
     axes[1].set_ylim(-1, 1)
     axes[1].set_title(
-        "Alignement directionnel moyen"
+        "Mean directional alignment"
     )
     axes[1].set_xlabel("Transformation")
     axes[1].set_ylabel(
-        "Cosinus moyen entre directions"
+        "Mean cosine between directions"
     )
     axes[1].tick_params(
         axis="x",
@@ -436,7 +436,7 @@ def plot_transformation_coherence(
             ax.legend(
                 handles[:2],
                 labels[:2],
-                title="Classe",
+                title="Class",
             )
 
     save_figure(
@@ -490,9 +490,9 @@ def plot_transformation_heatmap(
     )
 
     ax.set_title(
-        "Profil normalisé des transformations"
+        "Standardized transformation profiles"
     )
-    ax.set_xlabel("Métrique, z-score")
+    ax.set_xlabel("Metric (z-score)")
     ax.set_ylabel("Transformation")
 
     save_figure(
@@ -506,16 +506,16 @@ def plot_global_summary(
     output_dir: Path,
 ) -> None:
     selected = {
-        "AUC détection rupture": global_metrics.get(
+        "Semantic-break ROC AUC": global_metrics.get(
             "roc_auc_semantic_break"
         ),
         "Average Precision": global_metrics.get(
             "average_precision_semantic_break"
         ),
-        "Séparation parfaite": global_metrics.get(
+        "Perfect reference separation": global_metrics.get(
             "perfect_reference_separation_rate"
         ),
-        "Silhouette positive": global_metrics.get(
+        "Preserved-orbit silhouette": global_metrics.get(
             "positive_orbit_silhouette_cosine"
         ),
     }
@@ -554,9 +554,9 @@ def plot_global_summary(
     )
 
     ax.set_title(
-        "Résumé des métriques globales"
+        "Global metrics summary"
     )
-    ax.set_xlabel("Valeur")
+    ax.set_xlabel("Value")
 
     for bar, value in zip(bars, values):
         ax.text(

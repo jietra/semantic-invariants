@@ -1,0 +1,1001 @@
+semantic_id,polarity,variant,sentence,reference
+S001,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S001,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S001,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S001,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S001,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S001,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S001,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S001,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S001,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S001,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S002,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S002,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S002,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S002,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S002,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S002,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S002,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S002,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S002,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S002,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S003,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S003,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S003,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S003,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S003,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S003,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S003,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S003,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S003,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S003,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S004,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S004,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S004,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S004,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S004,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S004,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S004,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S004,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S004,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S004,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S005,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S005,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S005,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S005,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S005,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S005,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S005,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S005,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S005,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S005,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S006,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S006,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S006,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S006,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S006,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S006,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S006,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S006,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S006,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S006,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S007,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S007,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S007,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S007,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S007,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S007,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S007,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S007,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S007,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S007,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S008,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S008,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S008,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S008,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S008,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S008,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S008,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S008,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S008,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S008,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S009,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S009,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S009,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S009,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S009,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S009,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S009,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S009,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S009,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S009,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S010,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S010,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S010,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S010,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S010,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S010,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S010,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S010,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S010,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S010,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S011,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S011,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S011,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S011,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S011,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S011,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S011,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S011,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S011,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S011,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S012,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S012,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S012,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S012,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S012,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S012,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S012,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S012,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S012,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S012,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S013,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S013,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S013,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S013,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S013,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S013,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S013,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S013,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S013,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S013,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S014,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S014,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S014,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S014,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S014,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S014,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S014,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S014,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S014,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S014,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S015,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S015,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S015,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S015,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S015,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S015,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S015,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S015,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S015,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S015,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S016,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S016,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S016,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S016,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S016,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S016,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S016,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S016,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S016,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S016,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S017,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S017,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S017,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S017,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S017,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S017,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S017,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S017,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S017,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S017,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S018,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S018,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S018,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S018,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S018,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S018,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S018,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S018,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S018,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S018,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S019,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S019,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S019,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S019,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S019,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S019,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S019,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S019,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S019,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S019,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S020,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S020,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S020,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S020,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S020,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S020,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S020,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S020,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S020,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S020,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S021,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S021,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S021,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S021,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S021,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S021,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S021,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S021,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S021,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S021,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S022,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S022,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S022,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S022,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S022,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S022,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S022,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S022,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S022,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S022,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S023,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S023,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S023,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S023,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S023,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S023,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S023,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S023,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S023,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S023,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S024,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S024,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S024,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S024,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S024,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S024,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S024,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S024,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S024,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S024,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S025,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S025,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S025,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S025,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S025,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S025,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S025,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S025,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S025,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S025,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S026,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S026,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S026,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S026,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S026,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S026,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S026,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S026,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S026,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S026,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S027,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S027,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S027,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S027,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S027,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S027,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S027,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S027,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S027,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S027,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S028,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S028,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S028,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S028,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S028,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S028,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S028,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S028,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S028,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S028,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S029,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S029,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S029,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S029,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S029,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S029,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S029,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S029,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S029,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S029,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S030,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S030,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S030,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S030,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S030,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S030,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S030,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S030,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S030,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S030,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S031,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S031,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S031,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S031,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S031,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S031,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S031,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S031,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S031,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S031,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S032,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S032,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S032,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S032,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S032,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S032,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S032,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S032,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S032,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S032,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S033,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S033,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S033,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S033,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S033,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S033,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S033,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S033,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S033,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S033,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S034,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S034,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S034,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S034,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S034,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S034,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S034,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S034,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S034,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S034,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S035,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S035,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S035,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S035,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S035,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S035,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S035,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S035,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S035,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S035,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S036,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S036,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S036,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S036,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S036,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S036,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S036,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S036,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S036,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S036,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S037,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S037,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S037,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S037,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S037,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S037,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S037,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S037,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S037,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S037,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S038,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S038,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S038,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S038,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S038,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S038,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S038,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S038,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S038,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S038,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S039,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S039,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S039,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S039,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S039,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S039,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S039,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S039,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S039,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S039,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S040,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S040,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S040,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S040,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S040,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S040,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S040,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S040,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S040,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S040,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S041,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S041,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S041,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S041,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S041,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S041,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S041,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S041,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S041,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S041,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S042,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S042,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S042,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S042,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S042,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S042,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S042,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S042,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S042,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S042,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S043,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S043,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S043,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S043,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S043,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S043,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S043,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S043,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S043,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S043,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S044,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S044,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S044,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S044,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S044,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S044,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S044,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S044,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S044,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S044,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S045,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S045,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S045,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S045,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S045,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S045,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S045,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S045,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S045,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S045,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S046,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S046,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S046,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S046,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S046,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S046,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S046,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S046,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S046,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S046,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S047,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S047,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S047,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S047,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S047,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S047,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S047,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S047,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S047,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S047,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S048,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S048,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S048,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S048,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S048,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S048,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S048,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S048,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S048,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S048,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S049,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S049,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S049,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S049,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S049,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S049,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S049,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S049,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S049,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S049,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S050,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S050,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S050,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S050,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S050,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S050,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S050,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S050,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S050,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S050,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S051,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S051,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S051,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S051,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S051,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S051,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S051,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S051,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S051,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S051,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S052,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S052,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S052,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S052,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S052,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S052,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S052,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S052,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S052,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S052,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S053,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S053,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S053,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S053,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S053,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S053,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S053,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S053,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S053,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S053,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S054,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S054,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S054,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S054,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S054,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S054,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S054,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S054,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S054,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S054,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S055,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S055,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S055,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S055,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S055,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S055,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S055,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S055,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S055,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S055,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S056,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S056,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S056,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S056,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S056,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S056,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S056,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S056,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S056,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S056,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S057,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S057,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S057,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S057,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S057,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S057,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S057,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S057,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S057,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S057,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S058,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S058,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S058,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S058,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S058,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S058,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S058,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S058,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S058,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S058,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S059,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S059,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S059,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S059,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S059,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S059,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S059,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S059,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S059,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S059,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S060,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S060,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S060,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S060,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S060,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S060,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S060,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S060,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S060,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S060,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S061,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S061,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S061,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S061,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S061,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S061,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S061,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S061,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S061,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S061,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S062,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S062,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S062,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S062,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S062,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S062,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S062,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S062,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S062,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S062,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S063,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S063,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S063,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S063,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S063,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S063,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S063,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S063,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S063,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S063,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S064,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S064,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S064,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S064,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S064,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S064,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S064,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S064,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S064,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S064,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S065,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S065,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S065,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S065,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S065,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S065,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S065,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S065,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S065,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S065,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S066,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S066,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S066,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S066,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S066,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S066,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S066,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S066,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S066,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S066,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S067,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S067,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S067,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S067,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S067,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S067,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S067,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S067,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S067,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S067,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S068,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S068,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S068,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S068,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S068,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S068,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S068,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S068,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S068,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S068,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S069,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S069,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S069,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S069,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S069,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S069,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S069,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S069,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S069,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S069,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S070,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S070,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S070,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S070,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S070,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S070,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S070,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S070,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S070,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S070,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S071,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S071,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S071,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S071,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S071,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S071,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S071,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S071,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S071,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S071,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S072,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S072,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S072,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S072,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S072,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S072,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S072,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S072,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S072,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S072,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S073,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S073,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S073,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S073,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S073,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S073,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S073,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S073,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S073,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S073,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S074,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S074,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S074,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S074,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S074,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S074,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S074,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S074,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S074,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S074,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S075,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S075,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S075,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S075,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S075,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S075,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S075,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S075,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S075,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S075,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S076,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S076,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S076,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S076,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S076,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S076,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S076,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S076,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S076,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S076,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S077,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S077,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S077,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S077,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S077,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S077,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S077,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S077,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S077,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S077,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S078,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S078,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S078,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S078,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S078,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S078,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S078,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S078,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S078,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S078,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S079,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S079,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S079,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S079,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S079,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S079,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S079,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S079,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S079,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S079,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S080,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S080,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S080,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S080,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S080,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S080,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S080,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S080,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S080,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S080,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S081,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S081,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S081,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S081,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S081,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S081,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S081,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S081,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S081,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S081,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S082,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S082,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S082,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S082,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S082,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S082,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S082,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S082,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S082,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S082,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S083,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S083,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S083,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S083,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S083,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S083,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S083,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S083,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S083,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S083,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S084,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S084,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S084,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S084,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S084,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S084,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S084,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S084,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S084,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S084,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S085,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S085,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S085,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S085,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S085,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S085,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S085,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S085,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S085,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S085,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S086,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S086,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S086,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S086,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S086,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S086,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S086,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S086,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S086,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S086,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S087,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S087,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S087,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S087,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S087,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S087,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S087,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S087,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S087,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S087,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S088,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S088,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S088,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S088,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S088,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S088,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S088,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S088,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S088,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S088,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S089,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S089,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S089,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S089,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S089,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S089,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S089,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S089,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S089,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S089,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S090,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S090,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S090,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S090,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S090,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S090,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S090,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S090,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S090,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S090,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S091,positive,canonical,Marie gives a file to Luc.,Marie gives a file to Luc.
+S091,positive,passive,A file is given to Luc by Marie.,Marie gives a file to Luc.
+S091,positive,recipient_view,Luc receives a file from Marie.,Marie gives a file to Luc.
+S091,positive,paraphrase_1,Marie hands a file to Luc.,Marie gives a file to Luc.
+S091,positive,cleft,It is Marie who gives a file to Luc.,Marie gives a file to Luc.
+S091,negative,negation,Marie does not give a file to Luc.,Marie gives a file to Luc.
+S091,negative,role_swap,Luc gives a file to Marie.,Marie gives a file to Luc.
+S091,negative,recipient_change,Marie gives a file to Claire.,Marie gives a file to Luc.
+S091,negative,object_change,Marie gives a parcel to Luc.,Marie gives a file to Luc.
+S091,negative,future,Marie will give a file to Luc.,Marie gives a file to Luc.
+S092,positive,canonical,Paul sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S092,positive,passive,A notebook is sent to Nicolas by Paul.,Paul sends a notebook to Nicolas.
+S092,positive,recipient_view,Nicolas receives a notebook from Paul.,Paul sends a notebook to Nicolas.
+S092,positive,paraphrase_1,Paul mails a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S092,positive,cleft,It is Paul who sends a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S092,negative,negation,Paul does not send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S092,negative,role_swap,Nicolas sends a notebook to Paul.,Paul sends a notebook to Nicolas.
+S092,negative,recipient_change,Paul sends a notebook to Luc.,Paul sends a notebook to Nicolas.
+S092,negative,object_change,Paul sends a plan to Nicolas.,Paul sends a notebook to Nicolas.
+S092,negative,future,Paul will send a notebook to Nicolas.,Paul sends a notebook to Nicolas.
+S093,positive,canonical,Alice shows a plan to Emma.,Alice shows a plan to Emma.
+S093,positive,passive,A plan is shown to Emma by Alice.,Alice shows a plan to Emma.
+S093,positive,recipient_view,Emma is shown a plan by Alice.,Alice shows a plan to Emma.
+S093,positive,paraphrase_1,Alice presents a plan to Emma.,Alice shows a plan to Emma.
+S093,positive,cleft,It is Alice who shows a plan to Emma.,Alice shows a plan to Emma.
+S093,negative,negation,Alice does not show a plan to Emma.,Alice shows a plan to Emma.
+S093,negative,role_swap,Emma shows a plan to Alice.,Alice shows a plan to Emma.
+S093,negative,recipient_change,Alice shows a plan to Sophie.,Alice shows a plan to Emma.
+S093,negative,object_change,Alice shows a report to Emma.,Alice shows a plan to Emma.
+S093,negative,future,Alice will show a plan to Emma.,Alice shows a plan to Emma.
+S094,positive,canonical,Thomas lends a key to Paul.,Thomas lends a key to Paul.
+S094,positive,passive,A key is lent to Paul by Thomas.,Thomas lends a key to Paul.
+S094,positive,recipient_view,Paul borrows a key from Thomas.,Thomas lends a key to Paul.
+S094,positive,paraphrase_1,Thomas lets Paul borrow a key.,Thomas lends a key to Paul.
+S094,positive,cleft,It is Thomas who lends a key to Paul.,Thomas lends a key to Paul.
+S094,negative,negation,Thomas does not lend a key to Paul.,Thomas lends a key to Paul.
+S094,negative,role_swap,Paul lends a key to Thomas.,Thomas lends a key to Paul.
+S094,negative,recipient_change,Thomas lends a key to Nicolas.,Thomas lends a key to Paul.
+S094,negative,object_change,Thomas lends a photograph to Paul.,Thomas lends a key to Paul.
+S094,negative,future,Thomas will lend a key to Paul.,Thomas lends a key to Paul.
+S095,positive,canonical,Claire brings a book to Nicolas.,Claire brings a book to Nicolas.
+S095,positive,passive,A book is brought to Nicolas by Claire.,Claire brings a book to Nicolas.
+S095,positive,recipient_view,Nicolas receives a book from Claire.,Claire brings a book to Nicolas.
+S095,positive,paraphrase_1,Claire delivers a book to Nicolas.,Claire brings a book to Nicolas.
+S095,positive,cleft,It is Claire who brings a book to Nicolas.,Claire brings a book to Nicolas.
+S095,negative,negation,Claire does not bring a book to Nicolas.,Claire brings a book to Nicolas.
+S095,negative,role_swap,Nicolas brings a book to Claire.,Claire brings a book to Nicolas.
+S095,negative,recipient_change,Claire brings a book to Emma.,Claire brings a book to Nicolas.
+S095,negative,object_change,Claire brings a notebook to Nicolas.,Claire brings a book to Nicolas.
+S095,negative,future,Claire will bring a book to Nicolas.,Claire brings a book to Nicolas.
+S096,positive,canonical,Luc gives a report to Julien.,Luc gives a report to Julien.
+S096,positive,passive,A report is given to Julien by Luc.,Luc gives a report to Julien.
+S096,positive,recipient_view,Julien receives a report from Luc.,Luc gives a report to Julien.
+S096,positive,paraphrase_1,Luc hands a report to Julien.,Luc gives a report to Julien.
+S096,positive,cleft,It is Luc who gives a report to Julien.,Luc gives a report to Julien.
+S096,negative,negation,Luc does not give a report to Julien.,Luc gives a report to Julien.
+S096,negative,role_swap,Julien gives a report to Luc.,Luc gives a report to Julien.
+S096,negative,recipient_change,Luc gives a report to Marie.,Luc gives a report to Julien.
+S096,negative,object_change,Luc gives a book to Julien.,Luc gives a report to Julien.
+S096,negative,future,Luc will give a report to Julien.,Luc gives a report to Julien.
+S097,positive,canonical,Sophie sends a message to Alice.,Sophie sends a message to Alice.
+S097,positive,passive,A message is sent to Alice by Sophie.,Sophie sends a message to Alice.
+S097,positive,recipient_view,Alice receives a message from Sophie.,Sophie sends a message to Alice.
+S097,positive,paraphrase_1,Sophie mails a message to Alice.,Sophie sends a message to Alice.
+S097,positive,cleft,It is Sophie who sends a message to Alice.,Sophie sends a message to Alice.
+S097,negative,negation,Sophie does not send a message to Alice.,Sophie sends a message to Alice.
+S097,negative,role_swap,Alice sends a message to Sophie.,Sophie sends a message to Alice.
+S097,negative,recipient_change,Sophie sends a message to Marie.,Sophie sends a message to Alice.
+S097,negative,object_change,Sophie sends a letter to Alice.,Sophie sends a message to Alice.
+S097,negative,future,Sophie will send a message to Alice.,Sophie sends a message to Alice.
+S098,positive,canonical,Nicolas shows a letter to Luc.,Nicolas shows a letter to Luc.
+S098,positive,passive,A letter is shown to Luc by Nicolas.,Nicolas shows a letter to Luc.
+S098,positive,recipient_view,Luc is shown a letter by Nicolas.,Nicolas shows a letter to Luc.
+S098,positive,paraphrase_1,Nicolas presents a letter to Luc.,Nicolas shows a letter to Luc.
+S098,positive,cleft,It is Nicolas who shows a letter to Luc.,Nicolas shows a letter to Luc.
+S098,negative,negation,Nicolas does not show a letter to Luc.,Nicolas shows a letter to Luc.
+S098,negative,role_swap,Luc shows a letter to Nicolas.,Nicolas shows a letter to Luc.
+S098,negative,recipient_change,Nicolas shows a letter to Paul.,Nicolas shows a letter to Luc.
+S098,negative,object_change,Nicolas shows a file to Luc.,Nicolas shows a letter to Luc.
+S098,negative,future,Nicolas will show a letter to Luc.,Nicolas shows a letter to Luc.
+S099,positive,canonical,Emma lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S099,positive,passive,A photograph is lent to Sophie by Emma.,Emma lends a photograph to Sophie.
+S099,positive,recipient_view,Sophie borrows a photograph from Emma.,Emma lends a photograph to Sophie.
+S099,positive,paraphrase_1,Emma lets Sophie borrow a photograph.,Emma lends a photograph to Sophie.
+S099,positive,cleft,It is Emma who lends a photograph to Sophie.,Emma lends a photograph to Sophie.
+S099,negative,negation,Emma does not lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S099,negative,role_swap,Sophie lends a photograph to Emma.,Emma lends a photograph to Sophie.
+S099,negative,recipient_change,Emma lends a photograph to Alice.,Emma lends a photograph to Sophie.
+S099,negative,object_change,Emma lends a key to Sophie.,Emma lends a photograph to Sophie.
+S099,negative,future,Emma will lend a photograph to Sophie.,Emma lends a photograph to Sophie.
+S100,positive,canonical,Julien brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S100,positive,passive,A parcel is brought to Thomas by Julien.,Julien brings a parcel to Thomas.
+S100,positive,recipient_view,Thomas receives a parcel from Julien.,Julien brings a parcel to Thomas.
+S100,positive,paraphrase_1,Julien delivers a parcel to Thomas.,Julien brings a parcel to Thomas.
+S100,positive,cleft,It is Julien who brings a parcel to Thomas.,Julien brings a parcel to Thomas.
+S100,negative,negation,Julien does not bring a parcel to Thomas.,Julien brings a parcel to Thomas.
+S100,negative,role_swap,Thomas brings a parcel to Julien.,Julien brings a parcel to Thomas.
+S100,negative,recipient_change,Julien brings a parcel to Claire.,Julien brings a parcel to Thomas.
+S100,negative,object_change,Julien brings a message to Thomas.,Julien brings a parcel to Thomas.
+S100,negative,future,Julien will bring a parcel to Thomas.,Julien brings a parcel to Thomas.

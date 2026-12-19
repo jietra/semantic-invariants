@@ -31,15 +31,15 @@ def prompt_messages(sentence: str) -> list[dict]:
         {
             "role": "system",
             "content": (
-                "Tu génères une seule paraphrase française. Elle doit conserver strictement "
-                "le même contenu propositionnel, les mêmes participants, rôles, objet, polarité "
-                "et temporalité. Varie librement lexique et syntaxe. Ne donne ni commentaire, "
-                "ni liste, ni guillemets. Réponds uniquement en JSON."
+                "Generate exactly one grammatical English paraphrase. Preserve the "
+                "same propositional content, participants, roles, object, polarity, "
+                "and tense. Vary syntax and vocabulary. Return only a JSON object "
+                "with a paraphrase field; no explanation or quotation marks."
             ),
         },
         {
             "role": "user",
-            "content": f"Phrase source : {sentence}",
+            "content": f"Source sentence: {sentence}",
         },
     ]
 
@@ -81,7 +81,7 @@ def call_llama(url: str, model: str, sentence: str, seed: int, timeout: float,
     obj = content if isinstance(content, dict) else json.loads(content)
     text = normalize_text(obj["paraphrase"])
     if not text:
-        raise ValueError("Paraphrase vide")
+        raise ValueError("Empty paraphrase")
     return text
 
 
@@ -156,12 +156,12 @@ def save_visualizations(outdir: Path, texts: list[str], X: np.ndarray,
     for pos, lab in enumerate(unique_labels):
         mask = labels == lab
         color = "#999999" if lab == -1 else cmap(pos % 20)
-        name = "bruit" if lab == -1 else f"bucket {lab}"
+        name = "noise" if lab == -1 else f"bucket {lab}"
         ax.scatter(sample_z[mask, 0], sample_z[mask, 1], s=sizes[mask],
                    alpha=0.48, color=color, label=name)
     ax.scatter([source_z[0]], [source_z[1]], marker="*", s=260,
-               color="black", label="phrase source", zorder=10)
-    ax.set_title("Distribution empirique des paraphrases (projection PCA)")
+               color="black", label="source sentence", zorder=10)
+    ax.set_title("Empirical paraphrase distribution (PCA projection)")
     ax.set_xlabel("PCA 1")
     ax.set_ylabel("PCA 2")
     if len(unique_labels) <= 12:
@@ -177,8 +177,8 @@ def save_visualizations(outdir: Path, texts: list[str], X: np.ndarray,
     names = [t[:75] + ("…" if len(t) > 75 else "") for t, _ in reversed(top)]
     vals = [c for _, c in reversed(top)]
     ax.barh(names, vals)
-    ax.set_xlabel("Nombre d'occurrences")
-    ax.set_title("25 formulations exactes les plus fréquentes")
+    ax.set_xlabel("Number of occurrences")
+    ax.set_title("Top 25 most frequent exact formulations")
     fig.tight_layout()
     fig.savefig(outdir / "exact_frequencies.png", dpi=200)
     plt.close(fig)
@@ -189,9 +189,9 @@ def save_visualizations(outdir: Path, texts: list[str], X: np.ndarray,
     fig, ax = plt.subplots(figsize=(8, 5))
     ax.plot(np.arange(1, len(cum) + 1), cum)
     ax.axhline(0.8, color="black", linestyle="--", linewidth=1)
-    ax.set_xlabel("Nombre de formulations exactes distinctes")
-    ax.set_ylabel("Masse cumulée")
-    ax.set_title("Concentration de la distribution empirique")
+    ax.set_xlabel("Number of distinct exact formulations")
+    ax.set_ylabel("Cumulative mass")
+    ax.set_title("Concentration of empirical distribution")
     ax.grid(alpha=0.2)
     fig.tight_layout()
     fig.savefig(outdir / "cumulative_mass.png", dpi=200)
@@ -227,7 +227,7 @@ def main():
 
     existing = load_existing(raw_path)
     todo = [i for i in range(args.samples) if i not in existing or "error" in existing[i]]
-    print(f"{len(existing)} échantillons en cache, {len(todo)} à générer")
+    print(f"{len(existing)} cached samples, {len(todo)} to generate")
 
     lock = threading.Lock()
     jobs = [
@@ -246,14 +246,14 @@ def main():
                 completed += 1
                 if completed % 25 == 0 or completed == len(jobs):
                     ok = sum("text" in r for r in existing.values())
-                    print(f"Générés {completed}/{len(jobs)}; succès cumulés: {ok}")
+                    print(f"Generated {completed}/{len(jobs)}; succès cumulés: {ok}")
 
     rows = [existing[i] for i in sorted(existing) if i < args.samples and "text" in existing[i]]
     if not rows:
-        raise RuntimeError("Aucune génération valide")
+        raise RuntimeError("No valid generations")
     texts = [normalize_text(r["text"]) for r in rows]
 
-    print(f"Encodage de {len(texts)} paraphrases avec {args.embedding_model}")
+    print(f"Encoding {len(texts)} paraphrases avec {args.embedding_model}")
     encoder = SentenceTransformer(args.embedding_model, device=args.device)
     prefixed = ["query: " + t for t in texts]
     X = encoder.encode(prefixed, batch_size=args.batch_size, show_progress_bar=True,
@@ -308,7 +308,7 @@ def main():
 
     save_visualizations(outdir, texts, X, labels, source_embedding)
     print(json.dumps(summary, ensure_ascii=False, indent=2))
-    print(f"Résultats: {outdir}")
+    print(f"Results: {outdir}")
 
 
 if __name__ == "__main__":

@@ -8,19 +8,20 @@
 
 Consider the proposition:
 
-> *Marie donne un dossier à Luc.*  
-> (Marie gives a document to Luc.)
+> *Marie gives a document to Luc.*  
+> ("Marie donne un dossier à Luc" in French)
 
 A passive formulation or a recipient-oriented reformulation may preserve the central propositional content (positive transformations). Negation, future tense (`future`), and role exchange (`role_swap`) change the meaning (negative transformations). We would expect positive transformations to result in embeddings closer to the original sentence embedding, while negative ones would be further.
 
 Yet, in my initial experiments with MiniLM and multilingual E5, I observed that two negative transformations, `role_swap` and `future`, remained extremely close to the canonical sentence (cosine distance to the original sentence embedding), sometimes closer than meaning-preserving alternatives.
 
-![Cosine distance to reference by transformation](plots/02_distance_by_variant.png)
-![Cosine distance to reference by transformation](plots_e5_/02_distance_by_variant.png)
+![Cosine distance to reference by transformation](plots_EN/02_distance_by_variant.png)
+![Cosine distance to reference by transformation](plots_e5_EN/02_distance_by_variant.png)
 
 *Figure 1. Cosine distance to the reference sentence by transformation in the supplied experiment. TOP: using MiniLM embedding; BOTTOM: using E5. Blue: meaning-preserving variants (positive transformations); red: meaning-changing variants (negative transformations). `role_swap` and `future` overlap with, or lie below, distances of meaning-preserving forms. The plot does not imply that all transformations are equally difficult to distinguish.*
 
-> NOTE: This is a result of the **tested models and dataset**, not a proof that vectors are intrinsically incapable of representing semantic distinctions.
+> NOTE: This is a result of the **tested models and dataset**, not a proof that vectors are intrinsically incapable of representing semantic distinctions.  
+> NOTE: results are consistent in French and in English.
 
 This observation is not new and relates to previous research. For instance, difficulties with negation in embeddings have been reported independently ([Cao, 2025](https://arxiv.org/abs/2504.00584)).
 
@@ -54,7 +55,7 @@ $$
 
 Here $\delta_x$ is a Dirac point mass. The idea is **not limited to discrete measures**. Finite atomic measures are a convenient starting point because the paraphrases are sampled and can be embedded directly. Later, continuous measures and measures on metric graphs may be relevant.
 
-![Weighted PCA projection of affirmative paraphrases](distributions/identity/weighted_distribution_pca.png)
+![Weighted PCA projection of affirmative paraphrases](distributions_EN/identity/weighted_distribution_pca.png)
 
 *Figure 2. A weighted empirical distribution of affirmative paraphrases. Each circle is an embedded realization, with size reflecting its estimated weight; the star marks the source sentence. PCA is for visualization only. This picture shows support and weights, not the full high-dimensional geometry.*
 
@@ -86,7 +87,7 @@ $$
 R(C)=\frac{\min_{D\ne C}W_2(\mu_C,\mu_D)}{\mathrm{Dispersion}(\mu_C)}.
 $$
 
-![Local separation ratio](w2_concepts_e5_/local_separation_ratio.png)
+![Local separation ratio](w2_concepts_e5_EN/local_separation_ratio.png)
 
 *Figure 3. Local separation ratios for ten concepts. All displayed values exceed 1 in this dataset, meaning the nearest inter-concept distance exceeds the chosen intra-concept dispersion scale. This is **not** yet a controlled demonstration that weighted distributional representations outperform point embeddings at semantic-change discrimination.*
 
@@ -440,20 +441,20 @@ python 7_sample_paraphrase_distribution.py "Marie donne un dossier à Luc." \
 ### Weighted paraphrase distributions
 
 ```bash
-python 8_judged_paraphrase_distribution.py "Marie donne un dossier à Luc." \
+python 8_judged_paraphrase_distribution.py "Marie gives a file to Luc." \
   --count 50 --judge-runs 5 --output-dir distributions/identity
 
-python 8_judged_paraphrase_distribution.py "Marie ne donne pas de dossier à Luc." \
+python 8_judged_paraphrase_distribution.py "Marie does not give a file to Luc." \
   --count 50 --generation-batch-size 8 --max-generation-batches 30 \
   --judge-runs 5 --output-dir distributions/negation
 
-python 8_judged_paraphrase_distribution.py "Marie donnera un dossier à Luc." \
+python 8_judged_paraphrase_distribution.py "Marie will give a file to Luc." \
   --count 50 --judge-runs 5 --output-dir distributions/future
 
-python 8_judged_paraphrase_distribution.py "Luc donne un dossier à Marie." \
+python 8_judged_paraphrase_distribution.py "Luc gives a file to Marie." \
   --count 50 --judge-runs 5 --output-dir distributions/role_swap
 
-python 8_judged_paraphrase_distribution.py "Marie donne un colis à Luc." \
+python 8_judged_paraphrase_distribution.py "Marie gives a parcel to Luc." \
   --count 50 --judge-runs 5 --output-dir distributions/object_change
 ```
 

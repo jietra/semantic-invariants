@@ -1,0 +1,1808 @@
+[
+  {
+    "id": 0,
+    "text": "A file will be given to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.984,
+      "naturalness": 0.85,
+      "typicality": 0.6699999999999999
+    },
+    "std": {
+      "equivalence": 0.023021728866442697,
+      "naturalness": 0.03535533905932737,
+      "typicality": 0.09746794344808962
+    },
+    "raw_score": 0.551421792,
+    "judgments": [
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.029532590037212928
+  },
+  {
+    "id": 1,
+    "text": "Luc will receive a file from Marie.",
+    "mean": {
+      "equivalence": 0.8699999999999999,
+      "naturalness": 0.914,
+      "typicality": 0.69
+    },
+    "std": {
+      "equivalence": 0.04472135954999579,
+      "naturalness": 0.021908902300206617,
+      "typicality": 0.09617692030835673
+    },
+    "raw_score": 0.47734655399999987,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.92,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      }
+    ],
+    "weight": 0.025565330005960882
+  },
+  {
+    "id": 2,
+    "text": "Luc will be given a file by Marie.",
+    "mean": {
+      "equivalence": 0.9800000000000001,
+      "naturalness": 0.85,
+      "typicality": 0.65
+    },
+    "std": {
+      "equivalence": 0.021213203435596444,
+      "naturalness": 0.0,
+      "typicality": 0.04999999999999999
+    },
+    "raw_score": 0.530621,
+    "judgments": [
+      {
+        "equivalence": 0.98,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.028418558507270535
+  },
+  {
+    "id": 3,
+    "text": "Marie will hand a file to Luc.",
+    "mean": {
+      "equivalence": 0.9,
+      "naturalness": 0.9400000000000001,
+      "typicality": 0.8
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.02236067977499787,
+      "typicality": 0.03535533905932737
+    },
+    "raw_score": 0.6091200000000001,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03262274270703314
+  },
+  {
+    "id": 4,
+    "text": "Marie is going to give a file to Luc.",
+    "mean": {
+      "equivalence": 0.978,
+      "naturalness": 0.95,
+      "typicality": 0.9099999999999999
+    },
+    "std": {
+      "equivalence": 0.021679483388678818,
+      "naturalness": 0.0,
+      "typicality": 0.022360679774997866
+    },
+    "raw_score": 0.8268804179999999,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      }
+    ],
+    "weight": 0.04428537418882651
+  },
+  {
+    "id": 5,
+    "text": "Marie will be the one to give a file to Luc.",
+    "mean": {
+      "equivalence": 0.8799999999999999,
+      "naturalness": 0.8800000000000001,
+      "typicality": 0.5800000000000001
+    },
+    "std": {
+      "equivalence": 0.02738612787525833,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.04472135954999578
+    },
+    "raw_score": 0.39525376,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.02116867237402716
+  },
+  {
+    "id": 6,
+    "text": "To Luc, Marie will give a file.",
+    "mean": {
+      "equivalence": 0.986,
+      "naturalness": 0.7539999999999999,
+      "typicality": 0.45
+    },
+    "std": {
+      "equivalence": 0.021908902300206663,
+      "naturalness": 0.028809720581775892,
+      "typicality": 0.09354143466934851
+    },
+    "raw_score": 0.32986610279999995,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.75,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.75,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.98,
+        "naturalness": 0.72,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.75,
+        "typicality": 0.4
+      }
+    ],
+    "weight": 0.017666694574822926
+  },
+  {
+    "id": 7,
+    "text": "Marie will pass a file to Luc.",
+    "mean": {
+      "equivalence": 0.85,
+      "naturalness": 0.9040000000000001,
+      "typicality": 0.64
+    },
+    "std": {
+      "equivalence": 0.03535533905932737,
+      "naturalness": 0.008944271909999166,
+      "typicality": 0.0821583836257749
+    },
+    "raw_score": 0.41800960000000004,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.92,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.022387410739870366
+  },
+  {
+    "id": 8,
+    "text": "A file will be handed to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.884,
+      "naturalness": 0.866,
+      "typicality": 0.6
+    },
+    "std": {
+      "equivalence": 0.06542170893518451,
+      "naturalness": 0.03209361307176246,
+      "typicality": 0.061237243569579415
+    },
+    "raw_score": 0.4060445376,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.83,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.021746595872276463
+  },
+  {
+    "id": 9,
+    "text": "Giving a file to Luc is what Marie will do.",
+    "mean": {
+      "equivalence": 0.9299999999999999,
+      "naturalness": 0.8119999999999999,
+      "typicality": 0.5
+    },
+    "std": {
+      "equivalence": 0.027386127875258272,
+      "naturalness": 0.027748873851023186,
+      "typicality": 0.07905694150420947
+    },
+    "raw_score": 0.35114939999999994,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.78,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.83,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.018806567717246286
+  },
+  {
+    "id": 10,
+    "text": "Marie will hand over a file to Luc.",
+    "mean": {
+      "equivalence": 0.8640000000000001,
+      "naturalness": 0.9,
+      "typicality": 0.6539999999999999
+    },
+    "std": {
+      "equivalence": 0.021908902300206663,
+      "naturalness": 0.0,
+      "typicality": 0.05549774770204642
+    },
+    "raw_score": 0.43938754560000004,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.9,
+        "typicality": 0.72
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      }
+    ],
+    "weight": 0.023532352982636572
+  },
+  {
+    "id": 11,
+    "text": "It is to Luc that Marie will give a file.",
+    "mean": {
+      "equivalence": 0.9099999999999999,
+      "naturalness": 0.85,
+      "typicality": 0.47000000000000003
+    },
+    "std": {
+      "equivalence": 0.04183300132670376,
+      "naturalness": 0.0,
+      "typicality": 0.0273861278752583
+    },
+    "raw_score": 0.33082595,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      }
+    ],
+    "weight": 0.017718101273410506
+  },
+  {
+    "id": 12,
+    "text": "Marie will be giving a file to Luc.",
+    "mean": {
+      "equivalence": 0.914,
+      "naturalness": 0.9400000000000001,
+      "typicality": 0.8
+    },
+    "std": {
+      "equivalence": 0.03130495168499704,
+      "naturalness": 0.02236067977499787,
+      "typicality": 0.03535533905932737
+    },
+    "raw_score": 0.628217792,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.96,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03364556637837612
+  },
+  {
+    "id": 13,
+    "text": "Luc will get a file from Marie.",
+    "mean": {
+      "equivalence": 0.8780000000000001,
+      "naturalness": 0.946,
+      "typicality": 0.8
+    },
+    "std": {
+      "equivalence": 0.05890670590009254,
+      "naturalness": 0.015165750888103067,
+      "typicality": 0.061237243569579464
+    },
+    "raw_score": 0.5834050112000002,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.96,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.92,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.031245520709172886
+  },
+  {
+    "id": 14,
+    "text": "Marie will hand Luc a file.",
+    "mean": {
+      "equivalence": 0.8859999999999999,
+      "naturalness": 0.944,
+      "typicality": 0.7699999999999999
+    },
+    "std": {
+      "equivalence": 0.021908902300206663,
+      "naturalness": 0.0134164078649987,
+      "typicality": 0.07582875444051551
+    },
+    "raw_score": 0.5705978924799998,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.92,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.03055960768904385
+  },
+  {
+    "id": 15,
+    "text": "A file is to be given to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.8799999999999999,
+      "naturalness": 0.7860000000000001,
+      "typicality": 0.484
+    },
+    "std": {
+      "equivalence": 0.02738612787525833,
+      "naturalness": 0.046690470119715013,
+      "typicality": 0.08677557259966655
+    },
+    "raw_score": 0.2946003456,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.78,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.78,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.72,
+        "typicality": 0.42
+      }
+    ],
+    "weight": 0.015777960460848173
+  },
+  {
+    "id": 16,
+    "text": "Marie will deliver a file to Luc.",
+    "mean": {
+      "equivalence": 0.876,
+      "naturalness": 0.9040000000000001,
+      "typicality": 0.704
+    },
+    "std": {
+      "equivalence": 0.025099800796022288,
+      "naturalness": 0.008944271909999168,
+      "typicality": 0.008944271909999166
+    },
+    "raw_score": 0.488370364416,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.92,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.72
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.026155734082090848
+  },
+  {
+    "id": 17,
+    "text": "Luc will be the recipient of a file from Marie.",
+    "mean": {
+      "equivalence": 0.9179999999999999,
+      "naturalness": 0.776,
+      "typicality": 0.45999999999999996
+    },
+    "std": {
+      "equivalence": 0.02489979919597743,
+      "naturalness": 0.06580273550544836,
+      "typicality": 0.07416198487095665
+    },
+    "raw_score": 0.30081875903999994,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.82,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.78,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.94,
+        "naturalness": 0.68,
+        "typicality": 0.35
+      }
+    ],
+    "weight": 0.016111001079608146
+  },
+  {
+    "id": 18,
+    "text": "Marie will be handing Luc a file.",
+    "mean": {
+      "equivalence": 0.85,
+      "naturalness": 0.924,
+      "typicality": 0.6900000000000001
+    },
+    "std": {
+      "equivalence": 0.03535533905932737,
+      "naturalness": 0.02509980079602223,
+      "typicality": 0.08944271909999162
+    },
+    "raw_score": 0.46063709999999997,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.92,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.02467041895622191
+  },
+  {
+    "id": 19,
+    "text": "From Marie, Luc will receive a file.",
+    "mean": {
+      "equivalence": 0.8940000000000001,
+      "naturalness": 0.8140000000000001,
+      "typicality": 0.55
+    },
+    "std": {
+      "equivalence": 0.026076809620810618,
+      "naturalness": 0.02190890230020661,
+      "typicality": 0.07905694150420949
+    },
+    "raw_score": 0.3578179572000002,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.82,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.019163716761380022
+  },
+  {
+    "id": 20,
+    "text": "Marie will give Luc a file.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9620000000000001,
+      "typicality": 0.95
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.013038404810405309,
+      "typicality": 0.0
+    },
+    "raw_score": 0.9139,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.96,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.97,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.98,
+        "typicality": 0.95
+      }
+    ],
+    "weight": 0.048945896637702886
+  },
+  {
+    "id": 21,
+    "text": "Luc will be handed a file by Marie.",
+    "mean": {
+      "equivalence": 0.8939999999999999,
+      "naturalness": 0.844,
+      "typicality": 0.5740000000000001
+    },
+    "std": {
+      "equivalence": 0.07536577472566708,
+      "naturalness": 0.03781534080237808,
+      "typicality": 0.11674759098157014
+    },
+    "raw_score": 0.38719467561599996,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.82,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.62
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.020737050630670346
+  },
+  {
+    "id": 22,
+    "text": "Marie will provide Luc with a file.",
+    "mean": {
+      "equivalence": 0.876,
+      "naturalness": 0.9099999999999999,
+      "typicality": 0.75
+    },
+    "std": {
+      "equivalence": 0.025099800796022288,
+      "naturalness": 0.02236067977499787,
+      "typicality": 0.050000000000000044
+    },
+    "raw_score": 0.5237341199999999,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.02804971671206726
+  },
+  {
+    "id": 23,
+    "text": "A file will be delivered to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.834,
+      "naturalness": 0.8699999999999999,
+      "typicality": 0.5740000000000001
+    },
+    "std": {
+      "equivalence": 0.032093613071762395,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.04878524367060186
+    },
+    "raw_score": 0.34734675528,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.85,
+        "typicality": 0.62
+      }
+    ],
+    "weight": 0.018602908831793802
+  },
+  {
+    "id": 24,
+    "text": "It will be Marie who gives a file to Luc.",
+    "mean": {
+      "equivalence": 0.8699999999999999,
+      "naturalness": 0.89,
+      "typicality": 0.5900000000000001
+    },
+    "std": {
+      "equivalence": 0.057008771254956875,
+      "naturalness": 0.022360679774997918,
+      "typicality": 0.04183300132670376
+    },
+    "raw_score": 0.3974481899999999,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.02128619983212834
+  },
+  {
+    "id": 25,
+    "text": "A file is going to be given to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.968,
+      "naturalness": 0.8299999999999998,
+      "typicality": 0.55
+    },
+    "std": {
+      "equivalence": 0.029495762407505278,
+      "naturalness": 0.027386127875258272,
+      "typicality": 0.06123724356957946
+    },
+    "raw_score": 0.427751456,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.94,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.022909156966848573
+  },
+  {
+    "id": 26,
+    "text": "Marie will supply Luc with a file.",
+    "mean": {
+      "equivalence": 0.8139999999999998,
+      "naturalness": 0.8700000000000001,
+      "typicality": 0.54
+    },
+    "std": {
+      "equivalence": 0.04159326868617083,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.06519202405202648
+    },
+    "raw_score": 0.31128760079999995,
+    "judgments": [
+      {
+        "equivalence": 0.82,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.75,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.01667168260570666
+  },
+  {
+    "id": 27,
+    "text": "Luc is going to receive a file from Marie.",
+    "mean": {
+      "equivalence": 0.9359999999999999,
+      "naturalness": 0.9400000000000001,
+      "typicality": 0.8099999999999999
+    },
+    "std": {
+      "equivalence": 0.02190890230020661,
+      "naturalness": 0.022360679774997866,
+      "typicality": 0.0651920240520265
+    },
+    "raw_score": 0.6670594943999999,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.035725817993326116
+  },
+  {
+    "id": 28,
+    "text": "Marie will be the one giving Luc a file.",
+    "mean": {
+      "equivalence": 0.9199999999999999,
+      "naturalness": 0.8600000000000001,
+      "typicality": 0.5599999999999999
+    },
+    "std": {
+      "equivalence": 0.04472135954999578,
+      "naturalness": 0.04183300132670378,
+      "typicality": 0.04183300132670376
+    },
+    "raw_score": 0.4076262399999999,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.02183130737482817
+  },
+  {
+    "id": 29,
+    "text": "A file will be passed to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.8400000000000001,
+      "naturalness": 0.86,
+      "typicality": 0.5199999999999999
+    },
+    "std": {
+      "equivalence": 0.022360679774997866,
+      "naturalness": 0.022360679774997918,
+      "typicality": 0.057008771254956896
+    },
+    "raw_score": 0.31554432,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.016899660434767743
+  },
+  {
+    "id": 30,
+    "text": "Luc is to receive a file from Marie.",
+    "mean": {
+      "equivalence": 0.85,
+      "naturalness": 0.85,
+      "typicality": 0.5599999999999999
+    },
+    "std": {
+      "equivalence": 0.03535533905932737,
+      "naturalness": 0.03535533905932737,
+      "typicality": 0.07416198487095663
+    },
+    "raw_score": 0.34390999999999994,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.01841884594887011
+  },
+  {
+    "id": 31,
+    "text": "Marie will be the one to hand a file to Luc.",
+    "mean": {
+      "equivalence": 0.8459999999999999,
+      "naturalness": 0.8700000000000001,
+      "typicality": 0.546
+    },
+    "std": {
+      "equivalence": 0.0456070170039655,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.12680693987317887
+    },
+    "raw_score": 0.33997941431999995,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.9,
+        "typicality": 0.68
+      }
+    ],
+    "weight": 0.018208334907816478
+  },
+  {
+    "id": 32,
+    "text": "Giving Luc a file is what Marie will do.",
+    "mean": {
+      "equivalence": 0.9399999999999998,
+      "naturalness": 0.85,
+      "typicality": 0.55
+    },
+    "std": {
+      "equivalence": 0.02236067977499787,
+      "naturalness": 0.03535533905932737,
+      "typicality": 0.07071067811865474
+    },
+    "raw_score": 0.41308299999999987,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      }
+    ],
+    "weight": 0.02212355599167547
+  },
+  {
+    "id": 33,
+    "text": "A file from Marie is what Luc will receive.",
+    "mean": {
+      "equivalence": 0.876,
+      "naturalness": 0.784,
+      "typicality": 0.42000000000000004
+    },
+    "std": {
+      "equivalence": 0.060249481325568253,
+      "naturalness": 0.04774934554525331,
+      "typicality": 0.0447213595499958
+    },
+    "raw_score": 0.25268156928,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.83,
+        "naturalness": 0.82,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.7,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      }
+    ],
+    "weight": 0.013532909478314302
+  },
+  {
+    "id": 34,
+    "text": "The person who will give a file to Luc is Marie.",
+    "mean": {
+      "equivalence": 0.9,
+      "naturalness": 0.85,
+      "typicality": 0.49000000000000005
+    },
+    "std": {
+      "equivalence": 0.04999999999999999,
+      "naturalness": 0.03535533905932737,
+      "typicality": 0.02236067977499789
+    },
+    "raw_score": 0.337365,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.0180683142785629
+  },
+  {
+    "id": 35,
+    "text": "Marie is going to give Luc a file.",
+    "mean": {
+      "equivalence": 0.9720000000000001,
+      "naturalness": 0.952,
+      "typicality": 0.89
+    },
+    "std": {
+      "equivalence": 0.025884358211089593,
+      "naturalness": 0.004472135954999583,
+      "typicality": 0.04183300132670378
+    },
+    "raw_score": 0.8004965875200001,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.96,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.96,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      }
+    ],
+    "weight": 0.042872330924157785
+  },
+  {
+    "id": 36,
+    "text": "Marie will furnish Luc with a file.",
+    "mean": {
+      "equivalence": 0.852,
+      "naturalness": 0.7899999999999999,
+      "typicality": 0.426
+    },
+    "std": {
+      "equivalence": 0.05761944116355173,
+      "naturalness": 0.0651920240520265,
+      "typicality": 0.06985699678629192
+    },
+    "raw_score": 0.24429573215999995,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.78,
+        "naturalness": 0.75,
+        "typicality": 0.38
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.013083787783494151
+  },
+  {
+    "id": 37,
+    "text": "Marie will present Luc with a file.",
+    "mean": {
+      "equivalence": 0.826,
+      "naturalness": 0.9,
+      "typicality": 0.5799999999999998
+    },
+    "std": {
+      "equivalence": 0.04878524367060186,
+      "naturalness": 0.0,
+      "typicality": 0.027386127875258272
+    },
+    "raw_score": 0.35614807199999987,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.78,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.019074282437716552
+  },
+  {
+    "id": 38,
+    "text": "Marie will pass a file over to Luc.",
+    "mean": {
+      "equivalence": 0.8640000000000001,
+      "naturalness": 0.8859999999999999,
+      "typicality": 0.5900000000000001
+    },
+    "std": {
+      "equivalence": 0.021908902300206663,
+      "naturalness": 0.021908902300206663,
+      "typicality": 0.05477225575051661
+    },
+    "raw_score": 0.39022331904000007,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.88,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.020899256198001093
+  },
+  {
+    "id": 39,
+    "text": "Marie is to give a file to Luc.",
+    "mean": {
+      "equivalence": 0.8299999999999998,
+      "naturalness": 0.8700000000000001,
+      "typicality": 0.5900000000000001
+    },
+    "std": {
+      "equivalence": 0.04472135954999578,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.04183300132670376
+    },
+    "raw_score": 0.35361236999999995,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.018938477417478
+  },
+  {
+    "id": 40,
+    "text": "It will be Luc who receives a file from Marie.",
+    "mean": {
+      "equivalence": 0.8779999999999999,
+      "naturalness": 0.8860000000000001,
+      "typicality": 0.5900000000000001
+    },
+    "std": {
+      "equivalence": 0.046583258795408464,
+      "naturalness": 0.021908902300206663,
+      "typicality": 0.06519202405202644
+    },
+    "raw_score": 0.40297190216,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.88,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.84,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.021582034217115527
+  },
+  {
+    "id": 41,
+    "text": "What Marie will give to Luc is a file.",
+    "mean": {
+      "equivalence": 0.9,
+      "naturalness": 0.8699999999999999,
+      "typicality": 0.55
+    },
+    "std": {
+      "equivalence": 0.04999999999999999,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.04999999999999999
+    },
+    "raw_score": 0.387585,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.020757955299621482
+  }
+]

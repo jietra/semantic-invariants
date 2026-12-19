@@ -1,0 +1,2152 @@
+[
+  {
+    "id": 0,
+    "text": "Luc is not given a file by Marie.",
+    "mean": {
+      "equivalence": 0.978,
+      "naturalness": 0.79,
+      "typicality": 0.6
+    },
+    "std": {
+      "equivalence": 0.021679483388678818,
+      "naturalness": 0.04183300132670378,
+      "typicality": 0.061237243569579415
+    },
+    "raw_score": 0.45337341600000003,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.75,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.75,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.021236418677787805
+  },
+  {
+    "id": 1,
+    "text": "A file is not given to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.9760000000000002,
+      "naturalness": 0.8299999999999998,
+      "typicality": 0.6699999999999999
+    },
+    "std": {
+      "equivalence": 0.025099800796022288,
+      "naturalness": 0.027386127875258272,
+      "typicality": 0.09082951062292474
+    },
+    "raw_score": 0.5297275136000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.98,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.02481291330048592
+  },
+  {
+    "id": 2,
+    "text": "Marie hands no file to Luc.",
+    "mean": {
+      "equivalence": 0.9099999999999999,
+      "naturalness": 0.8680000000000001,
+      "typicality": 0.71
+    },
+    "std": {
+      "equivalence": 0.022360679774997866,
+      "naturalness": 0.07155417527999329,
+      "typicality": 0.09617692030835673
+    },
+    "raw_score": 0.5103414679999999,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.74,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.023904853484141744
+  },
+  {
+    "id": 3,
+    "text": "Marie gives Luc no file.",
+    "mean": {
+      "equivalence": 0.986,
+      "naturalness": 0.9299999999999999,
+      "typicality": 0.82
+    },
+    "std": {
+      "equivalence": 0.019493588689617945,
+      "naturalness": 0.02738612787525827,
+      "typicality": 0.04472135954999577
+    },
+    "raw_score": 0.7413966695999998,
+    "judgments": [
+      {
+        "equivalence": 0.96,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      }
+    ],
+    "weight": 0.03472768699332629
+  },
+  {
+    "id": 4,
+    "text": "It is not the case that Marie gives a file to Luc.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.8800000000000001,
+      "typicality": 0.6900000000000001
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.05477225575051661
+    },
+    "raw_score": 0.6072000000000002,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.02844179426072207
+  },
+  {
+    "id": 5,
+    "text": "Marie does not hand a file over to Luc.",
+    "mean": {
+      "equivalence": 0.8800000000000001,
+      "naturalness": 0.8699999999999999,
+      "typicality": 0.6599999999999999
+    },
+    "std": {
+      "equivalence": 0.02738612787525833,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.10839741694339401
+    },
+    "raw_score": 0.44466048,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.020828296917051906
+  },
+  {
+    "id": 6,
+    "text": "Luc receives no file from Marie.",
+    "mean": {
+      "equivalence": 0.9099999999999999,
+      "naturalness": 0.9099999999999999,
+      "typicality": 0.7699999999999999
+    },
+    "std": {
+      "equivalence": 0.02236067977499787,
+      "naturalness": 0.02236067977499787,
+      "typicality": 0.044721359549995836
+    },
+    "raw_score": 0.5802496699999997,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.02717941655795761
+  },
+  {
+    "id": 7,
+    "text": "To Luc, Marie gives no file.",
+    "mean": {
+      "equivalence": 0.97,
+      "naturalness": 0.8299999999999998,
+      "typicality": 0.6399999999999999
+    },
+    "std": {
+      "equivalence": 0.02738612787525833,
+      "naturalness": 0.027386127875258272,
+      "typicality": 0.06519202405202645
+    },
+    "raw_score": 0.4998060799999998,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.023411366432177182
+  },
+  {
+    "id": 8,
+    "text": "Luc is not handed a file by Marie.",
+    "mean": {
+      "equivalence": 0.9400000000000001,
+      "naturalness": 0.86,
+      "typicality": 0.7300000000000001
+    },
+    "std": {
+      "equivalence": 0.022360679774997866,
+      "naturalness": 0.022360679774997918,
+      "typicality": 0.02738612787525833
+    },
+    "raw_score": 0.5547240800000002,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.02598377495854468
+  },
+  {
+    "id": 9,
+    "text": "Marie gives no file to Luc.",
+    "mean": {
+      "equivalence": 0.974,
+      "naturalness": 0.924,
+      "typicality": 0.85
+    },
+    "std": {
+      "equivalence": 0.025099800796022288,
+      "naturalness": 0.02509980079602223,
+      "typicality": 0.03535533905932737
+    },
+    "raw_score": 0.7450901304,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.92,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      }
+    ],
+    "weight": 0.0349006920199792
+  },
+  {
+    "id": 10,
+    "text": "Marie does not pass a file to Luc.",
+    "mean": {
+      "equivalence": 0.866,
+      "naturalness": 0.85,
+      "typicality": 0.6299999999999999
+    },
+    "std": {
+      "equivalence": 0.05029910535983717,
+      "naturalness": 0.0,
+      "typicality": 0.05700877125495688
+    },
+    "raw_score": 0.4016014379999999,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.018811372652183998
+  },
+  {
+    "id": 11,
+    "text": "Luc does not receive a file from Marie.",
+    "mean": {
+      "equivalence": 0.9139999999999999,
+      "naturalness": 0.914,
+      "typicality": 0.79
+    },
+    "std": {
+      "equivalence": 0.04159326868617083,
+      "naturalness": 0.021908902300206617,
+      "typicality": 0.0651920240520265
+    },
+    "raw_score": 0.6032060357599999,
+    "judgments": [
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.92,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.028254713382594977
+  },
+  {
+    "id": 12,
+    "text": "No file is given to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.96,
+      "naturalness": 0.85,
+      "typicality": 0.67
+    },
+    "std": {
+      "equivalence": 0.022360679774997918,
+      "naturalness": 0.03535533905932737,
+      "typicality": 0.0670820393249937
+    },
+    "raw_score": 0.5248512,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.024584502384540654
+  },
+  {
+    "id": 13,
+    "text": "Marie does not deliver a file to Luc.",
+    "mean": {
+      "equivalence": 0.8460000000000001,
+      "naturalness": 0.89,
+      "typicality": 0.6199999999999999
+    },
+    "std": {
+      "equivalence": 0.0456070170039655,
+      "naturalness": 0.022360679774997918,
+      "typicality": 0.09082951062292473
+    },
+    "raw_score": 0.3949320888,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.018498974335650224
+  },
+  {
+    "id": 14,
+    "text": "From Marie, Luc gets no file.",
+    "mean": {
+      "equivalence": 0.914,
+      "naturalness": 0.7939999999999999,
+      "typicality": 0.5700000000000001
+    },
+    "std": {
+      "equivalence": 0.03507135583350034,
+      "naturalness": 0.046690470119715013,
+      "typicality": 0.06708203932499368
+    },
+    "raw_score": 0.37808352168000003,
+    "judgments": [
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.72,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.017709772294123533
+  },
+  {
+    "id": 15,
+    "text": "Marie is not the one who gives Luc a file.",
+    "mean": {
+      "equivalence": 0.89,
+      "naturalness": 0.8699999999999999,
+      "typicality": 0.6
+    },
+    "std": {
+      "equivalence": 0.04183300132670377,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.07905694150420946
+    },
+    "raw_score": 0.41347619999999996,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.01936759718726147
+  },
+  {
+    "id": 16,
+    "text": "Luc is given no file by Marie.",
+    "mean": {
+      "equivalence": 0.9540000000000001,
+      "naturalness": 0.8299999999999998,
+      "typicality": 0.64
+    },
+    "std": {
+      "equivalence": 0.008944271909999168,
+      "naturalness": 0.027386127875258272,
+      "typicality": 0.0651920240520265
+    },
+    "raw_score": 0.4834536192,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.022645402456995832
+  },
+  {
+    "id": 17,
+    "text": "Marie does not hand Luc a file.",
+    "mean": {
+      "equivalence": 0.8799999999999999,
+      "naturalness": 0.9340000000000002,
+      "typicality": 0.78
+    },
+    "std": {
+      "equivalence": 0.04472135954999579,
+      "naturalness": 0.02302172886644264,
+      "typicality": 0.057008771254956916
+    },
+    "raw_score": 0.564165888,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.92,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.026426037739482156
+  },
+  {
+    "id": 18,
+    "text": "Luc does not get a file from Marie.",
+    "mean": {
+      "equivalence": 0.9400000000000001,
+      "naturalness": 0.9200000000000002,
+      "typicality": 0.8400000000000001
+    },
+    "std": {
+      "equivalence": 0.022360679774997866,
+      "naturalness": 0.04472135954999578,
+      "typicality": 0.04183300132670376
+    },
+    "raw_score": 0.6828460800000004,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.03198512470207603
+  },
+  {
+    "id": 19,
+    "text": "Marie does not give a file over to Luc.",
+    "mean": {
+      "equivalence": 0.93,
+      "naturalness": 0.836,
+      "typicality": 0.61
+    },
+    "std": {
+      "equivalence": 0.027386127875258272,
+      "naturalness": 0.047222875812470366,
+      "typicality": 0.09617692030835673
+    },
+    "raw_score": 0.441064404,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.78,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.020659853482042155
+  },
+  {
+    "id": 20,
+    "text": "A file is not handed to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.898,
+      "naturalness": 0.8,
+      "typicality": 0.59
+    },
+    "std": {
+      "equivalence": 0.028635642126552733,
+      "naturalness": 0.03535533905932737,
+      "typicality": 0.08944271909999157
+    },
+    "raw_score": 0.380622688,
+    "judgments": [
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.8,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.01782870912888505
+  },
+  {
+    "id": 21,
+    "text": "It is not Marie who gives Luc a file.",
+    "mean": {
+      "equivalence": 0.65,
+      "naturalness": 0.9,
+      "typicality": 0.54
+    },
+    "std": {
+      "equivalence": 0.1,
+      "naturalness": 0.0,
+      "typicality": 0.0547722557505166
+    },
+    "raw_score": 0.0,
+    "judgments": [
+      {
+        "equivalence": 0.55,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.0
+  },
+  {
+    "id": 22,
+    "text": "Marie does not present Luc with a file.",
+    "mean": {
+      "equivalence": 0.8560000000000001,
+      "naturalness": 0.8699999999999999,
+      "typicality": 0.56
+    },
+    "std": {
+      "equivalence": 0.013416407864998751,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.0547722557505166
+    },
+    "raw_score": 0.3569889792000001,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.01672168494688997
+  },
+  {
+    "id": 23,
+    "text": "To Luc, no file is given by Marie.",
+    "mean": {
+      "equivalence": 0.932,
+      "naturalness": 0.63,
+      "typicality": 0.346
+    },
+    "std": {
+      "equivalence": 0.020493901531919167,
+      "naturalness": 0.08485281374238571,
+      "typicality": 0.05770615218501404
+    },
+    "raw_score": 0.18934265951999998,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.6,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.72,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.5,
+        "typicality": 0.25
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.65,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.68,
+        "typicality": 0.38
+      }
+    ],
+    "weight": 0.008868980511933114
+  },
+  {
+    "id": 24,
+    "text": "No file is handed to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.892,
+      "naturalness": 0.8039999999999999,
+      "typicality": 0.56
+    },
+    "std": {
+      "equivalence": 0.03033150177620623,
+      "naturalness": 0.06387487769068524,
+      "typicality": 0.09617692030835673
+    },
+    "raw_score": 0.35823975936,
+    "judgments": [
+      {
+        "equivalence": 0.84,
+        "naturalness": 0.72,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.75,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.016780272614834817
+  },
+  {
+    "id": 25,
+    "text": "Marie does not give Luc a file.",
+    "mean": {
+      "equivalence": 1.0,
+      "naturalness": 0.9559999999999998,
+      "typicality": 0.9200000000000002
+    },
+    "std": {
+      "equivalence": 0.0,
+      "naturalness": 0.008944271909999166,
+      "typicality": 0.027386127875258272
+    },
+    "raw_score": 0.87952,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.96,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.97,
+        "typicality": 0.9
+      }
+    ],
+    "weight": 0.04119750805037922
+  },
+  {
+    "id": 26,
+    "text": "Luc is not given any file by Marie.",
+    "mean": {
+      "equivalence": 0.9560000000000001,
+      "naturalness": 0.8240000000000001,
+      "typicality": 0.65
+    },
+    "std": {
+      "equivalence": 0.03781534080237807,
+      "naturalness": 0.04878524367060186,
+      "typicality": 0.07071067811865472
+    },
+    "raw_score": 0.4895041216000002,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.98,
+        "naturalness": 0.87,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.75,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.022928813432678982
+  },
+  {
+    "id": 27,
+    "text": "Marie hands Luc no file.",
+    "mean": {
+      "equivalence": 0.924,
+      "naturalness": 0.898,
+      "typicality": 0.76
+    },
+    "std": {
+      "equivalence": 0.02509980079602223,
+      "naturalness": 0.04816637831516919,
+      "typicality": 0.06519202405202651
+    },
+    "raw_score": 0.58268504448,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.92,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.82,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      }
+    ],
+    "weight": 0.027293491689558372
+  },
+  {
+    "id": 28,
+    "text": "A file is not delivered to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.8400000000000001,
+      "naturalness": 0.724,
+      "typicality": 0.4699999999999999
+    },
+    "std": {
+      "equivalence": 0.04183300132670376,
+      "naturalness": 0.0750333259292163,
+      "typicality": 0.07582875444051553
+    },
+    "raw_score": 0.240101568,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.6,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.72,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.011246573449823397
+  },
+  {
+    "id": 29,
+    "text": "Luc is not the recipient of a file from Marie.",
+    "mean": {
+      "equivalence": 0.916,
+      "naturalness": 0.8299999999999998,
+      "typicality": 0.5599999999999999
+    },
+    "std": {
+      "equivalence": 0.023021728866442655,
+      "naturalness": 0.027386127875258272,
+      "typicality": 0.04183300132670376
+    },
+    "raw_score": 0.3899932287999999,
+    "judgments": [
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.018267633690059785
+  },
+  {
+    "id": 30,
+    "text": "It is not the case that Luc is given a file by Marie.",
+    "mean": {
+      "equivalence": 0.99,
+      "naturalness": 0.78,
+      "typicality": 0.49400000000000005
+    },
+    "std": {
+      "equivalence": 0.022360679774997918,
+      "naturalness": 0.10954451150103323,
+      "typicality": 0.08173126696681018
+    },
+    "raw_score": 0.37765213200000003,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.75,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.62
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.017689565613417408
+  },
+  {
+    "id": 31,
+    "text": "Marie does not present a file to Luc.",
+    "mean": {
+      "equivalence": 0.8400000000000001,
+      "naturalness": 0.89,
+      "typicality": 0.6199999999999999
+    },
+    "std": {
+      "equivalence": 0.022360679774997866,
+      "naturalness": 0.022360679774997918,
+      "typicality": 0.08366600265340754
+    },
+    "raw_score": 0.38935008,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.01823750802166613
+  },
+  {
+    "id": 32,
+    "text": "A file is not passed to Luc by Marie.",
+    "mean": {
+      "equivalence": 0.8800000000000001,
+      "naturalness": 0.726,
+      "typicality": 0.5
+    },
+    "std": {
+      "equivalence": 0.021213203435596444,
+      "naturalness": 0.10064790112068903,
+      "typicality": 0.11726039399558574
+    },
+    "raw_score": 0.28110720000000006,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.55,
+        "typicality": 0.3
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.78,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.01316731414296385
+  },
+  {
+    "id": 33,
+    "text": "Marie does not hand over a file to Luc.",
+    "mean": {
+      "equivalence": 0.8699999999999999,
+      "naturalness": 0.9,
+      "typicality": 0.7
+    },
+    "std": {
+      "equivalence": 0.02738612787525833,
+      "naturalness": 0.0,
+      "typicality": 0.08660254037844385
+    },
+    "raw_score": 0.47684699999999985,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.02233594247009639
+  },
+  {
+    "id": 34,
+    "text": "Luc is not the one who receives a file from Marie.",
+    "mean": {
+      "equivalence": 0.9,
+      "naturalness": 0.85,
+      "typicality": 0.5700000000000001
+    },
+    "std": {
+      "equivalence": 0.046904157598234304,
+      "naturalness": 0.0,
+      "typicality": 0.04472135954999579
+    },
+    "raw_score": 0.39244500000000004,
+    "judgments": [
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.018382476858776465
+  },
+  {
+    "id": 35,
+    "text": "It is not the case that Marie gives Luc a file.",
+    "mean": {
+      "equivalence": 0.984,
+      "naturalness": 0.89,
+      "typicality": 0.6900000000000001
+    },
+    "std": {
+      "equivalence": 0.015165750888103114,
+      "naturalness": 0.022360679774997918,
+      "typicality": 0.022360679774997866
+    },
+    "raw_score": 0.5946060096000001,
+    "judgments": [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.98,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.027851880420342767
+  },
+  {
+    "id": 36,
+    "text": "Luc is not handed any file by Marie.",
+    "mean": {
+      "equivalence": 0.8860000000000001,
+      "naturalness": 0.8,
+      "typicality": 0.5800000000000001
+    },
+    "std": {
+      "equivalence": 0.021908902300206663,
+      "naturalness": 0.04999999999999999,
+      "typicality": 0.08366600265340754
+    },
+    "raw_score": 0.3642381440000002,
+    "judgments": [
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      }
+    ],
+    "weight": 0.017061242347752404
+  },
+  {
+    "id": 37,
+    "text": "Marie fails to give a file to Luc.",
+    "mean": {
+      "equivalence": 0.86,
+      "naturalness": 0.9,
+      "typicality": 0.67
+    },
+    "std": {
+      "equivalence": 0.022360679774997918,
+      "naturalness": 0.0,
+      "typicality": 0.04472135954999578
+    },
+    "raw_score": 0.44597879999999995,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      }
+    ],
+    "weight": 0.020890048211863816
+  },
+  {
+    "id": 38,
+    "text": "Marie passes no file to Luc.",
+    "mean": {
+      "equivalence": 0.906,
+      "naturalness": 0.8699999999999999,
+      "typicality": 0.7100000000000001
+    },
+    "std": {
+      "equivalence": 0.013416407864998748,
+      "naturalness": 0.02738612787525833,
+      "typicality": 0.04183300132670378
+    },
+    "raw_score": 0.5070303972,
+    "judgments": [
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      }
+    ],
+    "weight": 0.023749759949101754
+  },
+  {
+    "id": 39,
+    "text": "Marie does not supply Luc with a file.",
+    "mean": {
+      "equivalence": 0.8140000000000001,
+      "naturalness": 0.85,
+      "typicality": 0.54
+    },
+    "std": {
+      "equivalence": 0.047222875812470366,
+      "naturalness": 0.0,
+      "typicality": 0.06519202405202648
+    },
+    "raw_score": 0.304131564,
+    "judgments": [
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.75,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.014245796066336667
+  },
+  {
+    "id": 40,
+    "text": "Luc is not furnished with a file by Marie.",
+    "mean": {
+      "equivalence": 0.8400000000000001,
+      "naturalness": 0.646,
+      "typicality": 0.32999999999999996
+    },
+    "std": {
+      "equivalence": 0.0741619848709566,
+      "naturalness": 0.09787747442593725,
+      "typicality": 0.0670820393249937
+    },
+    "raw_score": 0.15041980800000002,
+    "judgments": [
+      {
+        "equivalence": 0.75,
+        "naturalness": 0.7,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.68,
+        "typicality": 0.3
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.5,
+        "typicality": 0.25
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.6,
+        "typicality": 0.3
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.75,
+        "typicality": 0.4
+      }
+    ],
+    "weight": 0.007045799130226143
+  },
+  {
+    "id": 41,
+    "text": "Marie does not extend a file to Luc.",
+    "mean": {
+      "equivalence": 0.704,
+      "naturalness": 0.49000000000000005,
+      "typicality": 0.21400000000000002
+    },
+    "std": {
+      "equivalence": 0.1543696861433617,
+      "naturalness": 0.07416198487095661,
+      "typicality": 0.0650384501660364
+    },
+    "raw_score": 0.0,
+    "judgments": [
+      {
+        "equivalence": 0.6,
+        "naturalness": 0.45,
+        "typicality": 0.15
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.5,
+        "typicality": 0.25
+      },
+      {
+        "equivalence": 0.5,
+        "naturalness": 0.4,
+        "typicality": 0.15
+      },
+      {
+        "equivalence": 0.72,
+        "naturalness": 0.5,
+        "typicality": 0.22
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.6,
+        "typicality": 0.3
+      }
+    ],
+    "weight": 0.0
+  },
+  {
+    "id": 42,
+    "text": "Luc gets no file from Marie.",
+    "mean": {
+      "equivalence": 0.9099999999999999,
+      "naturalness": 0.9199999999999999,
+      "typicality": 0.7699999999999999
+    },
+    "std": {
+      "equivalence": 0.04183300132670376,
+      "naturalness": 0.02738612787525827,
+      "typicality": 0.07582875444051551
+    },
+    "raw_score": 0.5866260399999997,
+    "judgments": [
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      }
+    ],
+    "weight": 0.027478091465187916
+  },
+  {
+    "id": 43,
+    "text": "Marie is not the one who hands a file to Luc.",
+    "mean": {
+      "equivalence": 0.85,
+      "naturalness": 0.85,
+      "typicality": 0.5700000000000001
+    },
+    "std": {
+      "equivalence": 0.03535533905932737,
+      "naturalness": 0.03535533905932737,
+      "typicality": 0.04472135954999577
+    },
+    "raw_score": 0.35005125,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.016396715469711103
+  },
+  {
+    "id": 44,
+    "text": "From Marie, Luc is not given a file.",
+    "mean": {
+      "equivalence": 0.9400000000000001,
+      "naturalness": 0.49000000000000005,
+      "typicality": 0.27999999999999997
+    },
+    "std": {
+      "equivalence": 0.05477225575051661,
+      "naturalness": 0.09617692030835673,
+      "typicality": 0.08366600265340755
+    },
+    "raw_score": 0.12122992000000002,
+    "judgments": [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.45,
+        "typicality": 0.25
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.55,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.35,
+        "typicality": 0.15
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.5,
+        "typicality": 0.3
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.35
+      }
+    ],
+    "weight": 0.0056785185159482785
+  },
+  {
+    "id": 45,
+    "text": "Luc is not presented with a file by Marie.",
+    "mean": {
+      "equivalence": 0.8300000000000001,
+      "naturalness": 0.7859999999999999,
+      "typicality": 0.45
+    },
+    "std": {
+      "equivalence": 0.07582875444051553,
+      "naturalness": 0.021908902300206663,
+      "typicality": 0.04999999999999999
+    },
+    "raw_score": 0.24366393000000003,
+    "judgments": [
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.75,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.78,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      }
+    ],
+    "weight": 0.011413437690742724
+  },
+  {
+    "id": 46,
+    "text": "Marie hands over no file to Luc.",
+    "mean": {
+      "equivalence": 0.908,
+      "naturalness": 0.85,
+      "typicality": 0.64
+    },
+    "std": {
+      "equivalence": 0.021679483388678818,
+      "naturalness": 0.0,
+      "typicality": 0.06519202405202645
+    },
+    "raw_score": 0.448508416,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      }
+    ],
+    "weight": 0.021008537701044702
+  },
+  {
+    "id": 47,
+    "text": "Marie does not pass a file over to Luc.",
+    "mean": {
+      "equivalence": 0.8939999999999999,
+      "naturalness": 0.79,
+      "typicality": 0.57
+    },
+    "std": {
+      "equivalence": 0.043931765272977596,
+      "naturalness": 0.08215838362577493,
+      "typicality": 0.09746794344808962
+    },
+    "raw_score": 0.35989597079999996,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.7,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.7,
+        "typicality": 0.5
+      }
+    ],
+    "weight": 0.0168578510486766
+  },
+  {
+    "id": 48,
+    "text": "Luc is not the person to whom Marie gives a file.",
+    "mean": {
+      "equivalence": 0.8859999999999999,
+      "naturalness": 0.8240000000000001,
+      "typicality": 0.55
+    },
+    "std": {
+      "equivalence": 0.0545893762558247,
+      "naturalness": 0.04335896677735759,
+      "typicality": 0.06123724356957944
+    },
+    "raw_score": 0.35576018719999997,
+    "judgments": [
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.82,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      }
+    ],
+    "weight": 0.016664127224140915
+  },
+  {
+    "id": 49,
+    "text": "Luc is not the one to whom a file is given by Marie.",
+    "mean": {
+      "equivalence": 0.8779999999999999,
+      "naturalness": 0.6599999999999999,
+      "typicality": 0.35
+    },
+    "std": {
+      "equivalence": 0.06457553716385173,
+      "naturalness": 0.0565685424949238,
+      "typicality": 0.03535533905932738
+    },
+    "raw_score": 0.1780742039999999,
+    "judgments": [
+      {
+        "equivalence": 0.94,
+        "naturalness": 0.6,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.72,
+        "typicality": 0.3
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.68,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.6,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.7,
+        "typicality": 0.35
+      }
+    ],
+    "weight": 0.008341155917835715
+  }
+]

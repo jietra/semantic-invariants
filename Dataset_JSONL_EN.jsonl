@@ -1,0 +1,1000 @@
+{"semantic_id": "S001", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S001", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S002", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S002", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S003", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S003", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S004", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S004", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S005", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S005", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S006", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S006", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S007", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S007", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S008", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S008", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S009", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S009", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S010", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S010", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S011", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S011", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S012", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S012", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S013", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S013", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S014", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S014", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S015", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S015", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S016", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S016", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S017", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S017", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S018", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S018", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S019", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S019", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S020", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S020", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S021", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S021", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S022", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S022", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S023", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S023", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S024", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S024", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S025", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S025", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S026", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S026", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S027", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S027", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S028", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S028", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S029", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S029", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S030", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S030", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S031", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S031", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S032", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S032", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S033", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S033", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S034", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S034", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S035", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S035", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S036", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S036", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S037", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S037", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S038", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S038", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S039", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S039", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S040", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S040", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S041", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S041", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S042", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S042", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S043", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S043", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S044", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S044", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S045", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S045", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S046", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S046", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S047", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S047", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S048", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S048", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S049", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S049", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S050", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S050", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S051", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S051", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S052", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S052", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S053", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S053", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S054", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S054", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S055", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S055", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S056", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S056", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S057", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S057", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S058", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S058", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S059", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S059", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S060", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S060", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S061", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S061", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S062", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S062", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S063", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S063", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S064", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S064", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S065", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S065", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S066", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S066", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S067", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S067", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S068", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S068", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S069", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S069", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S070", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S070", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S071", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S071", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S072", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S072", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S073", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S073", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S074", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S074", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S075", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S075", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S076", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S076", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S077", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S077", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S078", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S078", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S079", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S079", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S080", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S080", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S081", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S081", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S082", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S082", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S083", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S083", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S084", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S084", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S085", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S085", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S086", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S086", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S087", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S087", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S088", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S088", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S089", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S089", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S090", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S090", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S091", "polarity": "positive", "variant": "canonical", "sentence": "Marie gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "positive", "variant": "passive", "sentence": "A file is given to Luc by Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc receives a file from Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Marie hands a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "positive", "variant": "cleft", "sentence": "It is Marie who gives a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "negative", "variant": "negation", "sentence": "Marie does not give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "negative", "variant": "role_swap", "sentence": "Luc gives a file to Marie.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "negative", "variant": "recipient_change", "sentence": "Marie gives a file to Claire.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "negative", "variant": "object_change", "sentence": "Marie gives a parcel to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S091", "polarity": "negative", "variant": "future", "sentence": "Marie will give a file to Luc.", "reference": "Marie gives a file to Luc."}
+{"semantic_id": "S092", "polarity": "positive", "variant": "canonical", "sentence": "Paul sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "positive", "variant": "passive", "sentence": "A notebook is sent to Nicolas by Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a notebook from Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Paul mails a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "positive", "variant": "cleft", "sentence": "It is Paul who sends a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "negative", "variant": "negation", "sentence": "Paul does not send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas sends a notebook to Paul.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "negative", "variant": "recipient_change", "sentence": "Paul sends a notebook to Luc.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "negative", "variant": "object_change", "sentence": "Paul sends a plan to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S092", "polarity": "negative", "variant": "future", "sentence": "Paul will send a notebook to Nicolas.", "reference": "Paul sends a notebook to Nicolas."}
+{"semantic_id": "S093", "polarity": "positive", "variant": "canonical", "sentence": "Alice shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "positive", "variant": "passive", "sentence": "A plan is shown to Emma by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "positive", "variant": "recipient_view", "sentence": "Emma is shown a plan by Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Alice presents a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "positive", "variant": "cleft", "sentence": "It is Alice who shows a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "negative", "variant": "negation", "sentence": "Alice does not show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "negative", "variant": "role_swap", "sentence": "Emma shows a plan to Alice.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "negative", "variant": "recipient_change", "sentence": "Alice shows a plan to Sophie.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "negative", "variant": "object_change", "sentence": "Alice shows a report to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S093", "polarity": "negative", "variant": "future", "sentence": "Alice will show a plan to Emma.", "reference": "Alice shows a plan to Emma."}
+{"semantic_id": "S094", "polarity": "positive", "variant": "canonical", "sentence": "Thomas lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "positive", "variant": "passive", "sentence": "A key is lent to Paul by Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "positive", "variant": "recipient_view", "sentence": "Paul borrows a key from Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Thomas lets Paul borrow a key.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "positive", "variant": "cleft", "sentence": "It is Thomas who lends a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "negative", "variant": "negation", "sentence": "Thomas does not lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "negative", "variant": "role_swap", "sentence": "Paul lends a key to Thomas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "negative", "variant": "recipient_change", "sentence": "Thomas lends a key to Nicolas.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "negative", "variant": "object_change", "sentence": "Thomas lends a photograph to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S094", "polarity": "negative", "variant": "future", "sentence": "Thomas will lend a key to Paul.", "reference": "Thomas lends a key to Paul."}
+{"semantic_id": "S095", "polarity": "positive", "variant": "canonical", "sentence": "Claire brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "positive", "variant": "passive", "sentence": "A book is brought to Nicolas by Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "positive", "variant": "recipient_view", "sentence": "Nicolas receives a book from Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Claire delivers a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "positive", "variant": "cleft", "sentence": "It is Claire who brings a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "negative", "variant": "negation", "sentence": "Claire does not bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "negative", "variant": "role_swap", "sentence": "Nicolas brings a book to Claire.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "negative", "variant": "recipient_change", "sentence": "Claire brings a book to Emma.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "negative", "variant": "object_change", "sentence": "Claire brings a notebook to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S095", "polarity": "negative", "variant": "future", "sentence": "Claire will bring a book to Nicolas.", "reference": "Claire brings a book to Nicolas."}
+{"semantic_id": "S096", "polarity": "positive", "variant": "canonical", "sentence": "Luc gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "positive", "variant": "passive", "sentence": "A report is given to Julien by Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "positive", "variant": "recipient_view", "sentence": "Julien receives a report from Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Luc hands a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "positive", "variant": "cleft", "sentence": "It is Luc who gives a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "negative", "variant": "negation", "sentence": "Luc does not give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "negative", "variant": "role_swap", "sentence": "Julien gives a report to Luc.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "negative", "variant": "recipient_change", "sentence": "Luc gives a report to Marie.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "negative", "variant": "object_change", "sentence": "Luc gives a book to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S096", "polarity": "negative", "variant": "future", "sentence": "Luc will give a report to Julien.", "reference": "Luc gives a report to Julien."}
+{"semantic_id": "S097", "polarity": "positive", "variant": "canonical", "sentence": "Sophie sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "positive", "variant": "passive", "sentence": "A message is sent to Alice by Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "positive", "variant": "recipient_view", "sentence": "Alice receives a message from Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Sophie mails a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "positive", "variant": "cleft", "sentence": "It is Sophie who sends a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "negative", "variant": "negation", "sentence": "Sophie does not send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "negative", "variant": "role_swap", "sentence": "Alice sends a message to Sophie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "negative", "variant": "recipient_change", "sentence": "Sophie sends a message to Marie.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "negative", "variant": "object_change", "sentence": "Sophie sends a letter to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S097", "polarity": "negative", "variant": "future", "sentence": "Sophie will send a message to Alice.", "reference": "Sophie sends a message to Alice."}
+{"semantic_id": "S098", "polarity": "positive", "variant": "canonical", "sentence": "Nicolas shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "positive", "variant": "passive", "sentence": "A letter is shown to Luc by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "positive", "variant": "recipient_view", "sentence": "Luc is shown a letter by Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Nicolas presents a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "positive", "variant": "cleft", "sentence": "It is Nicolas who shows a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "negative", "variant": "negation", "sentence": "Nicolas does not show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "negative", "variant": "role_swap", "sentence": "Luc shows a letter to Nicolas.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "negative", "variant": "recipient_change", "sentence": "Nicolas shows a letter to Paul.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "negative", "variant": "object_change", "sentence": "Nicolas shows a file to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S098", "polarity": "negative", "variant": "future", "sentence": "Nicolas will show a letter to Luc.", "reference": "Nicolas shows a letter to Luc."}
+{"semantic_id": "S099", "polarity": "positive", "variant": "canonical", "sentence": "Emma lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "positive", "variant": "passive", "sentence": "A photograph is lent to Sophie by Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "positive", "variant": "recipient_view", "sentence": "Sophie borrows a photograph from Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Emma lets Sophie borrow a photograph.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "positive", "variant": "cleft", "sentence": "It is Emma who lends a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "negative", "variant": "negation", "sentence": "Emma does not lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "negative", "variant": "role_swap", "sentence": "Sophie lends a photograph to Emma.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "negative", "variant": "recipient_change", "sentence": "Emma lends a photograph to Alice.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "negative", "variant": "object_change", "sentence": "Emma lends a key to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S099", "polarity": "negative", "variant": "future", "sentence": "Emma will lend a photograph to Sophie.", "reference": "Emma lends a photograph to Sophie."}
+{"semantic_id": "S100", "polarity": "positive", "variant": "canonical", "sentence": "Julien brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "positive", "variant": "passive", "sentence": "A parcel is brought to Thomas by Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "positive", "variant": "recipient_view", "sentence": "Thomas receives a parcel from Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "positive", "variant": "paraphrase_1", "sentence": "Julien delivers a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "positive", "variant": "cleft", "sentence": "It is Julien who brings a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "negative", "variant": "negation", "sentence": "Julien does not bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "negative", "variant": "role_swap", "sentence": "Thomas brings a parcel to Julien.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "negative", "variant": "recipient_change", "sentence": "Julien brings a parcel to Claire.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "negative", "variant": "object_change", "sentence": "Julien brings a message to Thomas.", "reference": "Julien brings a parcel to Thomas."}
+{"semantic_id": "S100", "polarity": "negative", "variant": "future", "sentence": "Julien will bring a parcel to Thomas.", "reference": "Julien brings a parcel to Thomas."}

@@ -1,0 +1,222 @@
+[
+  {
+    "key": "Alice shows a plan to Emma.",
+    "semantic_ids": [
+      "S093"
+    ],
+    "reference": "Alice shows a plan to Emma.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Alice shows a plan to Emma.",
+      "It is Alice who shows a plan to Emma.",
+      "Alice presents a plan to Emma.",
+      "A plan is shown to Emma by Alice.",
+      "Emma is shown a plan by Alice."
+    ],
+    "within_dispersion": 0.26732855112391785
+  },
+  {
+    "key": "Claire brings a book to Nicolas.",
+    "semantic_ids": [
+      "S095"
+    ],
+    "reference": "Claire brings a book to Nicolas.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Claire brings a book to Nicolas.",
+      "It is Claire who brings a book to Nicolas.",
+      "Claire delivers a book to Nicolas.",
+      "A book is brought to Nicolas by Claire.",
+      "Nicolas receives a book from Claire."
+    ],
+    "within_dispersion": 0.29657650624331816
+  },
+  {
+    "key": "Emma lends a photograph to Sophie.",
+    "semantic_ids": [
+      "S099"
+    ],
+    "reference": "Emma lends a photograph to Sophie.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Emma lends a photograph to Sophie.",
+      "It is Emma who lends a photograph to Sophie.",
+      "Emma lets Sophie borrow a photograph.",
+      "A photograph is lent to Sophie by Emma.",
+      "Sophie borrows a photograph from Emma."
+    ],
+    "within_dispersion": 0.38283029244730715
+  },
+  {
+    "key": "Julien brings a parcel to Thomas.",
+    "semantic_ids": [
+      "S100"
+    ],
+    "reference": "Julien brings a parcel to Thomas.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Julien brings a parcel to Thomas.",
+      "It is Julien who brings a parcel to Thomas.",
+      "Julien delivers a parcel to Thomas.",
+      "A parcel is brought to Thomas by Julien.",
+      "Thomas receives a parcel from Julien."
+    ],
+    "within_dispersion": 0.28993100109883363
+  },
+  {
+    "key": "Luc gives a report to Julien.",
+    "semantic_ids": [
+      "S096"
+    ],
+    "reference": "Luc gives a report to Julien.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Luc gives a report to Julien.",
+      "It is Luc who gives a report to Julien.",
+      "Luc hands a report to Julien.",
+      "A report is given to Julien by Luc.",
+      "Julien receives a report from Luc."
+    ],
+    "within_dispersion": 0.254021318945799
+  },
+  {
+    "key": "Marie gives a file to Luc.",
+    "semantic_ids": [
+      "S091"
+    ],
+    "reference": "Marie gives a file to Luc.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Marie gives a file to Luc.",
+      "It is Marie who gives a file to Luc.",
+      "Marie hands a file to Luc.",
+      "A file is given to Luc by Marie.",
+      "Luc receives a file from Marie."
+    ],
+    "within_dispersion": 0.28995021417287214
+  },
+  {
+    "key": "Nicolas shows a letter to Luc.",
+    "semantic_ids": [
+      "S098"
+    ],
+    "reference": "Nicolas shows a letter to Luc.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Nicolas shows a letter to Luc.",
+      "It is Nicolas who shows a letter to Luc.",
+      "Nicolas presents a letter to Luc.",
+      "A letter is shown to Luc by Nicolas.",
+      "Luc is shown a letter by Nicolas."
+    ],
+    "within_dispersion": 0.2523309648041078
+  },
+  {
+    "key": "Paul sends a notebook to Nicolas.",
+    "semantic_ids": [
+      "S092"
+    ],
+    "reference": "Paul sends a notebook to Nicolas.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Paul sends a notebook to Nicolas.",
+      "It is Paul who sends a notebook to Nicolas.",
+      "Paul mails a notebook to Nicolas.",
+      "A notebook is sent to Nicolas by Paul.",
+      "Nicolas receives a notebook from Paul."
+    ],
+    "within_dispersion": 0.3047385224397956
+  },
+  {
+    "key": "Sophie sends a message to Alice.",
+    "semantic_ids": [
+      "S097"
+    ],
+    "reference": "Sophie sends a message to Alice.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Sophie sends a message to Alice.",
+      "It is Sophie who sends a message to Alice.",
+      "Sophie mails a message to Alice.",
+      "A message is sent to Alice by Sophie.",
+      "Alice receives a message from Sophie."
+    ],
+    "within_dispersion": 0.24854350923657598
+  },
+  {
+    "key": "Thomas lends a key to Paul.",
+    "semantic_ids": [
+      "S094"
+    ],
+    "reference": "Thomas lends a key to Paul.",
+    "variants": [
+      "canonical",
+      "cleft",
+      "paraphrase_1",
+      "passive",
+      "recipient_view"
+    ],
+    "sentences": [
+      "Thomas lends a key to Paul.",
+      "It is Thomas who lends a key to Paul.",
+      "Thomas lets Paul borrow a key.",
+      "A key is lent to Paul by Thomas.",
+      "Paul borrows a key from Thomas."
+    ],
+    "within_dispersion": 0.39433367039491474
+  }
+]

@@ -1,0 +1,1057 @@
+{
+  "source": "Marie gives a file to Luc.",
+  "paraphrases": [
+    "A file is given to Luc by Marie.",
+    "Luc receives a file from Marie.",
+    "Marie hands a file to Luc.",
+    "Marie gives Luc a file.",
+    "To Luc, Marie gives a file.",
+    "Luc is given a file by Marie.",
+    "It is Marie who gives a file to Luc.",
+    "Marie passes a file to Luc.",
+    "A file gets handed to Luc by Marie.",
+    "Marie is the one giving a file to Luc.",
+    "Luc gets a file from Marie.",
+    "A file is handed over to Luc by Marie.",
+    "Marie presents a file to Luc.",
+    "Marie delivers a file to Luc.",
+    "From Marie, Luc gets a file.",
+    "Luc is handed a file by Marie.",
+    "It is to Luc that Marie gives a file.",
+    "Marie passes Luc a file.",
+    "A file is delivered to Luc by Marie.",
+    "The one giving a file to Luc is Marie.",
+    "Marie gives over a file to Luc.",
+    "A file is passed to Luc by Marie.",
+    "It is Luc who receives a file from Marie.",
+    "Marie transfers a file to Luc.",
+    "A file is transferred to Luc by Marie.",
+    "Marie turns a file over to Luc.",
+    "From Marie, a file is given to Luc.",
+    "Luc is the recipient of a file from Marie.",
+    "Marie hands over a file to Luc.",
+    "A file goes from Marie to Luc.",
+    "Marie hands Luc a file.",
+    "Luc is the one who gets a file from Marie.",
+    "Marie conveys a file to Luc.",
+    "Marie supplies Luc with a file.",
+    "A file is received by Luc from Marie.",
+    "Marie presents Luc with a file.",
+    "Marie bestows a file upon Luc.",
+    "Marie is the one who hands a file to Luc.",
+    "Marie hands a file over to Luc.",
+    "A file is given by Marie to Luc."
+  ],
+  "runs": [
+    [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 1.0,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.78,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.92,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.75,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.88,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.7,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.62,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.83,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.72,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.72,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.78,
+        "naturalness": 0.75,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.75,
+        "typicality": 0.25
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.88,
+        "typicality": 0.8
+      }
+    ],
+    [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.97,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 1.0,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.92,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.92,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.6,
+        "typicality": 0.2
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.6,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.87,
+        "naturalness": 0.72,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.72,
+        "naturalness": 0.85,
+        "typicality": 0.25
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      }
+    ],
+    [
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.93,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.78,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.92,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.68,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.6,
+        "typicality": 0.3
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.6,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.75,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      }
+    ],
+    [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.95
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.95,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.75,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.65,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.7,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.75,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.7,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.75,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.7,
+        "naturalness": 0.8,
+        "typicality": 0.3
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.7,
+        "typicality": 0.5
+      }
+    ],
+    [
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.95,
+        "typicality": 0.8
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.9,
+        "typicality": 0.85
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.85,
+        "typicality": 0.68
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.95,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.65
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.7,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.88,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.8,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.95,
+        "naturalness": 0.65,
+        "typicality": 0.4
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.75
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.95,
+        "typicality": 0.9
+      },
+      {
+        "equivalence": 0.75,
+        "naturalness": 0.85,
+        "typicality": 0.45
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.8,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.9,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.85,
+        "naturalness": 0.7,
+        "typicality": 0.5
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.9,
+        "typicality": 0.55
+      },
+      {
+        "equivalence": 0.8,
+        "naturalness": 0.85,
+        "typicality": 0.35
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.85,
+        "typicality": 0.6
+      },
+      {
+        "equivalence": 0.9,
+        "naturalness": 0.9,
+        "typicality": 0.7
+      },
+      {
+        "equivalence": 1.0,
+        "naturalness": 0.82,
+        "typicality": 0.55
+      }
+    ]
+  ]
+}

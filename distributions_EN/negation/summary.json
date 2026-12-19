@@ -1,0 +1,13 @@
+{
+  "source": "Marie does not give a file to Luc.",
+  "paraphrase_count": 50,
+  "judge_runs": 5,
+  "effective_support_exp_entropy": 45.098545102855326,
+  "max_weight": 0.04119750805037922,
+  "min_positive_weight": 0.0056785185159482785,
+  "zero_weight_count": 2,
+  "bucket_count_excluding_noise": 1,
+  "noise_mass": 0.0,
+  "embedding_model": "intfloat/multilingual-e5-base",
+  "weight_formula": "equivalence^2.0 * naturalness^1.0 * typicality^1.0; poids nul si equivalence < 0.75; normalisation finale"
+}
